@@ -3,8 +3,8 @@
         "CharacterId": 10150,
         "MessageJP": "コトネ",
         "MessageKR": "코토네",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "琴音",
+        "MessageEN": "Kotone"
     },
     {
         "MessageId": 101490010,
@@ -27,8 +27,8 @@
         "ImagePath": "",
         "MessageJP": "一つ聞きたいことがあるんだけど",
         "MessageKR": "선생님",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師",
+        "MessageEN": "Sensei"
     },
     {
         "MessageId": 101500020,
@@ -39,8 +39,8 @@
         "ImagePath": "",
         "MessageJP": "先生って普段メガネかけてる？",
         "MessageKR": "선생님은 평소에 안경 써?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "你平常會戴眼鏡嗎？",
+        "MessageEN": "Do you usually wear glasses?"
     },
     {
         "MessageId": 101500030,
@@ -51,8 +51,8 @@
         "ImagePath": "",
         "MessageJP": "かけてるよ",
         "MessageKR": "응. 안경을 쓰는 편이야.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "嗯，我平常會戴眼鏡",
+        "MessageEN": "Yes, I do wear glasses."
     },
     {
         "MessageId": 101500030,
@@ -63,8 +63,8 @@
         "ImagePath": "",
         "MessageJP": "かけてないよ",
         "MessageKR": "눈이 나쁘지 않아서 안경은 안 써.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我視力不錯，所以不戴眼鏡",
+        "MessageEN": "No, I have decent vision and don't wear glasses."
     },
     {
         "MessageId": 101500040,
@@ -75,8 +75,8 @@
         "ImagePath": "",
         "MessageJP": "あ、私と一緒だ",
         "MessageKR": "나랑 같네.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "跟我一樣呢",
+        "MessageEN": "That's the same as me."
     },
     {
         "MessageId": 101500041,
@@ -87,8 +87,8 @@
         "ImagePath": "",
         "MessageJP": "私も目が悪いから、潜る時以外はずっとメガネをかけてるんだ",
         "MessageKR": "나도 눈이 나빠서 물 위에 있을 때는 계속 안경을 쓰고 다니거든.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我也因為視力不好，在水面上總是戴著眼鏡",
+        "MessageEN": "I also have poor vision, so I keep my glasses on even while I'm out on the water."
     },
     {
         "MessageId": 101500050,
@@ -99,8 +99,8 @@
         "ImagePath": "",
         "MessageJP": "そっか",
         "MessageKR": "그렇구나.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "原來如此",
+        "MessageEN": "I see."
     },
     {
         "MessageId": 101500051,
@@ -111,8 +111,8 @@
         "ImagePath": "",
         "MessageJP": "裸眼で生活できるなんて、ちょっと羨ましいな",
         "MessageKR": "맨 눈으로 생활할 수 있다니 조금 부럽네.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "能用裸眼生活，實在讓人有點羨慕",
+        "MessageEN": "I'm jealous that you don't need glasses!"
     },
     {
         "MessageId": 101500052,
@@ -123,8 +123,8 @@
         "ImagePath": "",
         "MessageJP": "私は目が悪くて、かなり前からメガネをかけてるから",
         "MessageKR": "나는 눈이 나빠서 꽤 예전부터 안경을 썼었거든.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我因為視力不好，從很久以前就開始戴眼鏡了",
+        "MessageEN": "I've been wearing glasses ever since I was a kid!"
     },
     {
         "MessageId": 101500070,
@@ -135,8 +135,8 @@
         "ImagePath": "",
         "MessageJP": "どのくらい目が悪いの？",
         "MessageKR": "\"얼마나 눈이 나쁘기에?\"",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "「你的視力到底有多差？」",
+        "MessageEN": "Just how bad is your vision?"
     },
     {
         "MessageId": 101500080,
@@ -147,8 +147,8 @@
         "ImagePath": "",
         "MessageJP": "うーん……最近測ってないから分からないけど……",
         "MessageKR": "글쎄. 오랫동안 측정해 보지 않아서 모르겠는데……",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "這個嘛，我很久沒測了，所以也不清楚……",
+        "MessageEN": "I haven't checked in a long time, so I'm not sure..."
     },
     {
         "MessageId": 101500081,
@@ -159,8 +159,8 @@
         "ImagePath": "",
         "MessageJP": "メガネを外したら、一歩も歩けないくらい……かな",
         "MessageKR": "안경을 벗으면 한 발자국도 걸을 수 없는 수준이랄까.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "大概是摘下眼鏡之後，連一步都走不了的程度吧",
+        "MessageEN": "But I can't navigate ANYTHING without my glasses."
     },
     {
         "MessageId": 101500090,
@@ -171,8 +171,8 @@
         "ImagePath": "",
         "MessageJP": "それは大変そうだね……",
         "MessageKR": "고생이 많겠네……",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "那一定很辛苦吧……",
+        "MessageEN": "That sounds rough..."
     },
     {
         "MessageId": 101500100,
@@ -183,8 +183,8 @@
         "ImagePath": "",
         "MessageJP": "でも、そこまで不便でもないよ",
         "MessageKR": "그래도 생각만큼 불편하진 않아.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "不過倒也沒有想像中那麼不方便",
+        "MessageEN": "It's not as bad as you'd think."
     },
     {
         "MessageId": 101500110,
@@ -195,8 +195,8 @@
         "ImagePath": "",
         "MessageJP": "目に頼らなくても、危険を察知する方法はあるからね",
         "MessageKR": "시력 말고도 위험을 감지하는 방법은 여럿 있으니까",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "因為除了用眼睛看之外，還有很多方法能察覺危險",
+        "MessageEN": "We have lots of other senses besides our eyesight!"
     },
     {
         "MessageId": 101490117,
@@ -207,7 +207,7 @@
         "ImagePath": "",
         "MessageJP": "コトネの絆イベントへ",
         "MessageKR": "코토네의 인연스토리로",
-        "MessageTW": "前往的羈絆劇情",
-        "MessageEN": "Go to 's Bond Story"
+        "MessageTW": "前往琴音的羈絆劇情",
+        "MessageEN": "Go to Kotone's Bond Story"
     }
 ]

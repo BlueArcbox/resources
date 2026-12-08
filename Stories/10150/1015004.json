@@ -3,8 +3,8 @@
         "CharacterId": 10150,
         "MessageJP": "コトネ",
         "MessageKR": "코토네",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "琴音",
+        "MessageEN": "Kotone"
     },
     {
         "MessageId": 101490300,
@@ -27,8 +27,8 @@
         "ImagePath": "",
         "MessageJP": "先生、この豆知識知ってる？",
         "MessageKR": "선생님 그거 알아?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師，你知道這個小知識嗎？",
+        "MessageEN": "Sensei, did you know?"
     },
     {
         "MessageId": 101500310,
@@ -39,8 +39,8 @@
         "ImagePath": "",
         "MessageJP": "シャチって社会性があるから、平均10頭くらい友達がいて",
         "MessageKR": "범고래는 사회적인 동물이라서 평균적으로 10명의 친구를 두고",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "虎鯨是群居動物，平均有十個朋友",
+        "MessageEN": "Orcas are social animals, so they have around 10 friends on average"
     },
     {
         "MessageId": 101500311,
@@ -51,8 +51,8 @@
         "ImagePath": "",
         "MessageJP": "イルカや人と友達になることもあるんだって",
         "MessageKR": "가끔은 다른 돌고래나 사람과 친구 관계를 맺기도 한대.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "有時也會和其他海豚或人類成為朋友",
+        "MessageEN": "And sometimes even befriend dolphins or humans."
     },
     {
         "MessageId": 101500320,
@@ -63,8 +63,8 @@
         "ImagePath": "",
         "MessageJP": "へぇ、面白い話だね",
         "MessageKR": "그것 참 신기한 사실이네.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "真是有趣的知識",
+        "MessageEN": "That's quite interesting."
     },
     {
         "MessageId": 101500330,
@@ -75,8 +75,8 @@
         "ImagePath": "",
         "MessageJP": "でしょ？",
         "MessageKR": "그렇지?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "對吧？",
+        "MessageEN": "Right?"
     },
     {
         "MessageId": 101500331,
@@ -87,8 +87,8 @@
         "ImagePath": "",
         "MessageJP": "でも私はそうじゃなくて……",
         "MessageKR": "그런데 나는 친구가 많지 않은 편이라서",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "但我的朋友不算多",
+        "MessageEN": "I don't even have that many friends!"
     },
     {
         "MessageId": 101500332,
@@ -99,8 +99,8 @@
         "ImagePath": "",
         "MessageJP": "部員以外だと、友達って呼べる人がほとんどいないんだよね",
         "MessageKR": "부원들 외에는 친구라 할 사람이 거의 없거든",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "除了部員外，幾乎沒有能稱為朋友的人",
+        "MessageEN": "Outside of the club, I don't know who I'd call a friend."
     },
     {
         "MessageId": 101500340,
@@ -111,8 +111,8 @@
         "ImagePath": "",
         "MessageJP": "だから、時々思うんだ",
         "MessageKR": "그래서 가끔은 이런 생각을 하곤 해",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "所以我偶爾會這麼想",
+        "MessageEN": "Which makes me think..."
     },
     {
         "MessageId": 101500341,
@@ -123,8 +123,8 @@
         "ImagePath": "",
         "MessageJP": "私の交友関係って、シャチより狭いのかもって",
         "MessageKR": "내 인간 관계는 범고래 이하인게 아닐까, 하고.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我的人際關係，該不會連虎鯨都不如吧",
+        "MessageEN": "Maybe my interpersonal relationships are even worse than those of orcas."
     },
     {
         "MessageId": 101500350,
@@ -135,8 +135,8 @@
         "ImagePath": "",
         "MessageJP": "うーん、あまり気にしなくていいと思うけど……",
         "MessageKR": "글쎄. 그건 그리 신경 쓸 필요는 없는 것 같은데.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "這個嘛，我覺得你不需要太在意",
+        "MessageEN": "I wouldn't worry about that too much."
     },
     {
         "MessageId": 101500360,
@@ -147,8 +147,8 @@
         "ImagePath": "",
         "MessageJP": "どうして？",
         "MessageKR": "어째서?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "為什麼？",
+        "MessageEN": "What? Why not?"
     },
     {
         "MessageId": 101500370,
@@ -159,8 +159,8 @@
         "ImagePath": "",
         "MessageJP": "友達は……数以上に、関係の深さが大事だから",
         "MessageKR": "친구 관계에서 중요한 건 숫자보다 사귐의 깊이니까.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "朋友比起數量，交情的深度更重要",
+        "MessageEN": "Because the quality of connection matters over quantity."
     },
     {
         "MessageId": 101500380,
@@ -171,8 +171,8 @@
         "ImagePath": "",
         "MessageJP": "ダイビング部のみんなは、お互いにとってかけがえのない親友でしょう？",
         "MessageKR": "다이빙부의 부원들은 서로에게 있어 둘도 없는 절친이잖아?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "潛水部的部員們，對彼此來說都是無可取代的摯友吧？",
+        "MessageEN": "The Diving Club members are your best friends, right?"
     },
     {
         "MessageId": 101500390,
@@ -183,8 +183,8 @@
         "ImagePath": "",
         "MessageJP": "そうだけど……",
         "MessageKR": "그렇긴 하지만",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "話是這麼說沒錯……",
+        "MessageEN": "That's true..."
     },
     {
         "MessageId": 101500391,
@@ -195,8 +195,8 @@
         "ImagePath": "",
         "MessageJP": "それでいいのかな",
         "MessageKR": "그걸로 괜찮은걸까",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "但這樣真的好嗎？",
+        "MessageEN": "But is that really okay?"
     },
     {
         "MessageId": 101500400,
@@ -207,8 +207,8 @@
         "ImagePath": "",
         "MessageJP": "コトネがいいと思うなら、それでいいんだよ",
         "MessageKR": "스스로가 괜찮다면 괜찮은 거지",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "只要你覺得滿意就沒問題了",
+        "MessageEN": "As long as you think so."
     },
     {
         "MessageId": 101500410,
@@ -219,8 +219,8 @@
         "ImagePath": "",
         "MessageJP": "それなら",
         "MessageKR": "그럼",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "那麼",
+        "MessageEN": "In that case"
     },
     {
         "MessageId": 101500411,
@@ -231,8 +231,8 @@
         "ImagePath": "",
         "MessageJP": "私は、それでいいって思う",
         "MessageKR": "나는 괜찮다고 생각해.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我覺得這樣就很好",
+        "MessageEN": "I think it's OK."
     },
     {
         "MessageId": 101490427,
@@ -243,8 +243,8 @@
         "ImagePath": "",
         "MessageJP": "コトネの絆イベントへ",
         "MessageKR": "코토네의 인연스토리로",
-        "MessageTW": "前往的羈絆劇情",
-        "MessageEN": "Go to 's Bond Story"
+        "MessageTW": "前往琴音的羈絆劇情",
+        "MessageEN": "Go to Kotone's Bond Story"
     },
     {
         "MessageId": 101500420,
@@ -255,8 +255,8 @@
         "ImagePath": "",
         "MessageJP": "先生、いい知らせだよ",
         "MessageKR": "선생님, 좋은 소식이야.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師，有個好消息",
+        "MessageEN": "Sensei, I have good news."
     },
     {
         "MessageId": 101500430,
@@ -267,8 +267,8 @@
         "ImagePath": "",
         "MessageJP": "あの子から返事が来たんだ",
         "MessageKR": "전에 말했던 그 친구에게 답장이 왔어",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "之前提過的那位朋友回覆我了",
+        "MessageEN": "My friend replied to me!"
     },
     {
         "MessageId": 101500440,
@@ -279,8 +279,8 @@
         "ImagePath": "",
         "MessageJP": "それはよかった！",
         "MessageKR": "다행이네.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "太好了",
+        "MessageEN": "I'm glad to hear it!"
     },
     {
         "MessageId": 101500440,
@@ -291,8 +291,8 @@
         "ImagePath": "",
         "MessageJP": "やっぱり何か事情があったの？",
         "MessageKR": "역시 무슨 사정이 있었던 모양이지?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "果然是有什麼原因吧？",
+        "MessageEN": "So there was a reason, right?"
     },
     {
         "MessageId": 101500450,
@@ -303,8 +303,8 @@
         "ImagePath": "",
         "MessageJP": "うん",
         "MessageKR": "응.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "嗯",
+        "MessageEN": "Yeah."
     },
     {
         "MessageId": 101500451,
@@ -315,8 +315,8 @@
         "ImagePath": "",
         "MessageJP": "普段はネットに張りついてる子なんだけど",
         "MessageKR": "평소에는 인터넷을 늘 끼고 사는 친구였는데",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "他平常總是泡在網路上",
+        "MessageEN": "She's an internet addict,"
     },
     {
         "MessageId": 101500460,
@@ -327,8 +327,8 @@
         "ImagePath": "",
         "MessageJP": "オデュッセイアの船団がD.U.に戻ってきた時、たまたま通信機器が使えなくなってたんだって",
         "MessageKR": "우연찮게 오디세이아의 선단이 D.U.에 돌아왔을 때 통신 기기를 못쓰게 되었대",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "但奧德賽艦隊回到D.U.時，他碰巧不能使用通訊設備",
+        "MessageEN": "but turns out she couldn't use any of her comms equipment after Odyssey returned to D.U."
     },
     {
         "MessageId": 101500461,
@@ -339,8 +339,8 @@
         "ImagePath": "",
         "MessageJP": "たしか、副部長に没収されたとか言ってたな",
         "MessageKR": "부장에게 압수당했다나 뭐라나",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "好像是被部長沒收了之類的",
+        "MessageEN": "Apparently her president confiscated all of it."
     },
     {
         "MessageId": 101500470,
@@ -351,8 +351,8 @@
         "ImagePath": "",
         "MessageJP": "機器を没収された？",
         "MessageKR": "부장에게 기기를 압수당했다고?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "設備被部長沒收了？",
+        "MessageEN": "Her club president took her equipment?"
     },
     {
         "MessageId": 101500470,
@@ -363,8 +363,8 @@
         "ImagePath": "",
         "MessageJP": "なんだか厳しい雰囲気の部活だね……",
         "MessageKR": "뭔가 엄격한 분위기의 동아리인가 보네……",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "看來是個氣氛很嚴格的社團呢……",
+        "MessageEN": "Her club must be really strict..."
     },
     {
         "MessageId": 101500480,
@@ -375,8 +375,8 @@
         "ImagePath": "",
         "MessageJP": "どうだろう？そこまでは知らないけど",
         "MessageKR": "글쎄. 그것까진 듣지 못했는데",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我也不確定。那方面的事我沒聽說",
+        "MessageEN": "I don't really know all the details"
     },
     {
         "MessageId": 101500481,
@@ -387,8 +387,8 @@
         "ImagePath": "",
         "MessageJP": "書いてあった話だと",
         "MessageKR": "답장에 적힌 이야기로는",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "不過照回覆裡寫的",
+        "MessageEN": "But based on what she wrote,"
     },
     {
         "MessageId": 101500482,
@@ -399,8 +399,8 @@
         "ImagePath": "",
         "MessageJP": "シャーレに仕掛けた盗聴器が見つかって怒られたらしいよ",
         "MessageKR": "샬레에 설치한 도청기를 걸리는 바람에 크게 혼이 났다고",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "他在夏萊裝的竊聽器被發現，所以被狠狠訓了一頓",
+        "MessageEN": "she got in serious trouble because the wiretapping device she installed at Schale was discovered."
     },
     {
         "MessageId": 101500490,
@@ -411,8 +411,8 @@
         "ImagePath": "",
         "MessageJP": "……ん？",
         "MessageKR": "으응?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "嗯？",
+        "MessageEN": "H-Huh?"
     },
     {
         "MessageId": 101500490,
@@ -423,8 +423,8 @@
         "ImagePath": "",
         "MessageJP": "盗聴器……？",
         "MessageKR": "도청기……?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "竊聽器……？",
+        "MessageEN": "Wiretapping device...?"
     },
     {
         "MessageId": 101500500,
@@ -435,8 +435,8 @@
         "ImagePath": "",
         "MessageJP": "うん。何か心当たりがあるの？",
         "MessageKR": "응. 뭔가 아는 거라도 있어?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "嗯。你知道些什麼嗎？",
+        "MessageEN": "Yeah. Do you know anything about it?"
     },
     {
         "MessageId": 101500510,
@@ -447,8 +447,8 @@
         "ImagePath": "",
         "MessageJP": "うーん……",
         "MessageKR": "글쎄……",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "這個嘛……",
+        "MessageEN": "Maybe..."
     },
     {
         "MessageId": 101500510,
@@ -459,8 +459,8 @@
         "ImagePath": "",
         "MessageJP": "ありすぎて、分からないかも……",
         "MessageKR": "짚이는 게 너무 많아서 오히려 모르겠는걸.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "想到的事情太多，反而不知道是哪一件",
+        "MessageEN": "I don't even know where to start."
     },
     {
         "MessageId": 101500520,
@@ -471,8 +471,8 @@
         "ImagePath": "",
         "MessageJP": "ふーん？とにかく、先生がいなかったらずっと誤解したままだったと思う",
         "MessageKR": "여하튼 선생님이 아니었더라면 계속 오해를 할 뻔 했어.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "總之，要不是老師，我差點就一直誤會下去了",
+        "MessageEN": "Anyways, the misunderstanding might've gotten worse if it weren't for you."
     },
     {
         "MessageId": 101500521,
@@ -483,7 +483,7 @@
         "ImagePath": "",
         "MessageJP": "本当にありがとう",
         "MessageKR": "고마워, 선생님.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "謝謝你，老師",
+        "MessageEN": "Thank you, Sensei."
     }
 ]

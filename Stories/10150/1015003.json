@@ -3,8 +3,8 @@
         "CharacterId": 10150,
         "MessageJP": "コトネ",
         "MessageKR": "코토네",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "琴音",
+        "MessageEN": "Kotone"
     },
     {
         "MessageId": 101490210,
@@ -27,8 +27,8 @@
         "ImagePath": "",
         "MessageJP": "先生、さっきロードス号の前を通ってなかった？",
         "MessageKR": "선생님, 아까 로도스 호의 현측 앞에서 지나가는 걸 본 것 같은데",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師，我剛才好像看到你從羅德斯號旁邊經過",
+        "MessageEN": "Sensei, I think I saw you walking past Rhodes earlier."
     },
     {
         "MessageId": 101500220,
@@ -39,8 +39,8 @@
         "ImagePath": "",
         "MessageJP": "オデュッセイアに用があったの？",
         "MessageKR": "혹시 오늘 오디세이아 학원에 왔었어?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "你今天有來奧德賽嗎？",
+        "MessageEN": "Were you at Odyssey today?"
     },
     {
         "MessageId": 101500230,
@@ -51,8 +51,8 @@
         "ImagePath": "",
         "MessageJP": "うん。海上取締りのことでお願いがあって……",
         "MessageKR": "응. 해양 단속 관련으로 부탁할 게 있어서……",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "嗯，因為有海上取締的委託……",
+        "MessageEN": "I had to ask about maritime enforcement."
     },
     {
         "MessageId": 101500230,
@@ -63,8 +63,8 @@
         "ImagePath": "",
         "MessageJP": "トライデントに行ってたんだ",
         "MessageKR": "트라이던트에 볼 일이 있었거든.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "所以去了一趟三叉戟",
+        "MessageEN": "I had some business with Trident today."
     },
     {
         "MessageId": 101500240,
@@ -75,8 +75,8 @@
         "ImagePath": "",
         "MessageJP": "シャーレの先生って、そんなことまでやるの？",
         "MessageKR": "샬레의 선생님은 그런 일까지 하는 거야?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "夏萊的老師連這種事也要做嗎？",
+        "MessageEN": "So Schale is responsible for stuff like that too?"
     },
     {
         "MessageId": 101500241,
@@ -87,8 +87,8 @@
         "ImagePath": "",
         "MessageJP": "いろいろと大変だね",
         "MessageKR": "여러모로 고생이 많네.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "各方面都很辛苦呢",
+        "MessageEN": "Sounds like you have a lot on your plate."
     },
     {
         "MessageId": 101500250,
@@ -99,8 +99,8 @@
         "ImagePath": "",
         "MessageJP": "コトネは、今日もダイビングの仕事？",
         "MessageKR": "코토네도 배 위에 있었다니, 오늘도 다이빙 일이 있는 거야?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "琴音也在船上的話，今天也有潛水工作嗎？",
+        "MessageEN": "I didn't know you were there. Are you diving today?"
     },
     {
         "MessageId": 101500260,
@@ -111,8 +111,8 @@
         "ImagePath": "",
         "MessageJP": "ううん。今日は非番だよ",
         "MessageKR": "아니. 나는 오늘 비번이거든.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "沒有，我今天休假",
+        "MessageEN": "Nope. I'm off today."
     },
     {
         "MessageId": 101500261,
@@ -123,8 +123,8 @@
         "ImagePath": "",
         "MessageJP": "一日中、本でも読もうかなと思ってるんだ",
         "MessageKR": "하루종일 책이나 읽으면서 보내려고.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "打算一整天都看看書",
+        "MessageEN": "So I'm thinking of reading all day."
     },
     {
         "MessageId": 101500262,
@@ -135,8 +135,8 @@
         "ImagePath": "",
         "MessageJP": "ここは涼しくて気持ちいいから、本を読むにはちょうどいいんだよ",
         "MessageKR": "여기가 서늘하고 시원해서 책 읽기에는 좋아.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "這裡涼爽又舒服，很適合看書",
+        "MessageEN": "The nice breeze here makes it the perfect place to read."
     },
     {
         "MessageId": 101500270,
@@ -147,8 +147,8 @@
         "ImagePath": "",
         "MessageJP": "おすすめの休憩スペースってこと？",
         "MessageKR": "코토네가 추천하는 휴식 장소라니 궁금해지는 걸.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "琴音推薦的休息地點，讓我有點好奇",
+        "MessageEN": "Now I'm curious about your break spot."
     },
     {
         "MessageId": 101500280,
@@ -159,8 +159,8 @@
         "ImagePath": "",
         "MessageJP": "一度見てみたいな。仕事が終わったら寄ってもいい？",
         "MessageKR": "일 끝나고 한 번 들려도 돼?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "工作結束後，我可以去看看嗎？",
+        "MessageEN": "Can I check it out after work?"
     },
     {
         "MessageId": 101500290,
@@ -171,8 +171,8 @@
         "ImagePath": "",
         "MessageJP": "もちろん",
         "MessageKR": "물론이야",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "當然",
+        "MessageEN": "Come see!"
     },
     {
         "MessageId": 101500291,
@@ -183,8 +183,8 @@
         "ImagePath": "",
         "MessageJP": "私は本を読みながらのんびり待ってるから",
         "MessageKR": "나는 느긋하게 책을 읽으며 기다리고 있을테니",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我會悠閒地看書等你",
+        "MessageEN": "I'll read until you get here,"
     },
     {
         "MessageId": 101500292,
@@ -195,8 +195,8 @@
         "ImagePath": "",
         "MessageJP": "近くに来たら教えて",
         "MessageKR": "근처에 오면 알려줘",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "到附近時再告訴我",
+        "MessageEN": "so just let me know when you're close."
     },
     {
         "MessageId": 101490297,
@@ -207,7 +207,7 @@
         "ImagePath": "",
         "MessageJP": "コトネの絆イベントへ",
         "MessageKR": "코토네의 인연스토리로",
-        "MessageTW": "前往的羈絆劇情",
-        "MessageEN": "Go to 's Bond Story"
+        "MessageTW": "前往琴音的羈絆劇情",
+        "MessageEN": "Go to Kotone's Bond Story"
     }
 ]

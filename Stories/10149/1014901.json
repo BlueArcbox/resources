@@ -3,8 +3,8 @@
         "CharacterId": 10149,
         "MessageJP": "ココロ",
         "MessageKR": "코코로",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "心",
+        "MessageEN": "Kokoro"
     },
     {
         "MessageId": 101480010,
@@ -27,8 +27,8 @@
         "ImagePath": "",
         "MessageJP": "トライデントの生徒に聞いたんですが……",
         "MessageKR": "선생님",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師",
+        "MessageEN": "Sensei"
     },
     {
         "MessageId": 101490020,
@@ -39,8 +39,8 @@
         "ImagePath": "",
         "MessageJP": "先生、バナナを持ってきちゃったんですね",
         "MessageKR": "아까 트라이던트 학생들이 이야기하는 걸 들었어요",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "剛才我聽三叉戟的學生們說了",
+        "MessageEN": "I heard Trident students talking earlier."
     },
     {
         "MessageId": 101490021,
@@ -51,8 +51,8 @@
         "ImagePath": "",
         "MessageJP": "かなり話題になってましたよ",
         "MessageKR": "배에 바나나를 들고 타셨다가 소란이 있었다고",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "聽說您帶香蕉上船，還引起了一陣騷動",
+        "MessageEN": "Something about you getting into trouble after bringing a banana on board."
     },
     {
         "MessageId": 101490030,
@@ -63,8 +63,8 @@
         "ImagePath": "",
         "MessageJP": "うん……すごく怒られちゃった……",
         "MessageKR": "응. 그렇게 무섭게 반응하는 학생들은 처음 봤어……",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "嗯。我還是第一次看到學生們反應那麼激烈……",
+        "MessageEN": "I've never seen students so mad..."
     },
     {
         "MessageId": 101490030,
@@ -75,8 +75,8 @@
         "ImagePath": "",
         "MessageJP": "みんなの目、怖かったな……",
         "MessageKR": "바나나를 악마의 열매처럼 노려보더라……",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "他們盯著香蕉的樣子，就像在看惡魔果實一樣……",
+        "MessageEN": "It's like banana was an evil, devil fruit."
     },
     {
         "MessageId": 101490040,
@@ -87,8 +87,8 @@
         "ImagePath": "",
         "MessageJP": "船の上では、バナナはタブーとされているんです",
         "MessageKR": "오래된 관습이긴 하지만, 바나나는 주변 식재료를 쉽게 썩게 만드는 성질이 있으니까요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "雖然是古老的習俗，但香蕉確實有讓周圍食材更容易腐壞的特性",
+        "MessageEN": "It's an old custom, but bananas tend to make food spoil faster."
     },
     {
         "MessageId": 101490050,
@@ -99,8 +99,8 @@
         "ImagePath": "",
         "MessageJP": "周囲の食材を腐りやすくするので",
         "MessageKR": "식재료 수급이 한정된 배 위에서는 꺼려지는 게 당연한지라",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "在食材補給有限的船上，會忌諱香蕉也是理所當然的",
+        "MessageEN": "That's why people don't like them on ships, since food is limited to begin with."
     },
     {
         "MessageId": 101490051,
@@ -111,8 +111,8 @@
         "ImagePath": "",
         "MessageJP": "大げさだと思われるかもしれませんが、安全対策としてご理解ください",
         "MessageKR": "안전을 위한 조치이니 다소 과장되게 느껴져도 이해해주세요",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "這是基於安全方面的考量，即使有點反應過度也請您諒解",
+        "MessageEN": "It's a safety measure, so please understand even if it feels a bit excessive."
     },
     {
         "MessageId": 101490060,
@@ -123,8 +123,8 @@
         "ImagePath": "",
         "MessageJP": "規則なら仕方ないね",
         "MessageKR": "어쩔 수 없지",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "那也沒辦法",
+        "MessageEN": "I understand, I understand."
     },
     {
         "MessageId": 101490070,
@@ -135,8 +135,8 @@
         "ImagePath": "",
         "MessageJP": "そういえば、ダイビングにも規則ってあるの？",
         "MessageKR": "그나저나 다이빙을 할 때도 어기면 안 되는 수칙 같은 게 있어?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "話說，潛水時也有不能違反的規則嗎？",
+        "MessageEN": "Are there rules when diving that you can't break?"
     },
     {
         "MessageId": 101490080,
@@ -147,8 +147,8 @@
         "ImagePath": "",
         "MessageJP": "ええ、いくつかありますよ",
         "MessageKR": "물론이에요",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "當然有",
+        "MessageEN": "Of course."
     },
     {
         "MessageId": 101490081,
@@ -159,8 +159,8 @@
         "ImagePath": "",
         "MessageJP": "たとえば――",
         "MessageKR": "바로 생각나는 것만 해도 꽤 많지만, 하나만 꼽아보자면",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "光是馬上想到的就有很多，但要舉一個例子的話",
+        "MessageEN": "I can think of many, but if I had to pick one..."
     },
     {
         "MessageId": 101490090,
@@ -171,8 +171,8 @@
         "ImagePath": "",
         "MessageJP": "水の中に入った後は",
         "MessageKR": "물 속에 들어간 뒤에는",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "進到水裡之後",
+        "MessageEN": "Once you go in the water,"
     },
     {
         "MessageId": 101490091,
@@ -183,8 +183,8 @@
         "ImagePath": "",
         "MessageJP": "必ず水の外に出なければならない、とか",
         "MessageKR": "꼭 물 밖으로 나와야 해요",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "一定要回到水面上",
+        "MessageEN": "you must come out."
     },
     {
         "MessageId": 101490100,
@@ -195,8 +195,8 @@
         "ImagePath": "",
         "MessageJP": "なんか、意味深だね……",
         "MessageKR": "뭔가 의미심장한 수칙이구나……",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "真是個意味深長的規則呢……",
+        "MessageEN": "That's quite a rule..."
     },
     {
         "MessageId": 101480107,
@@ -207,7 +207,7 @@
         "ImagePath": "",
         "MessageJP": "ココロの絆イベントへ",
         "MessageKR": "코코로의 인연스토리로",
-        "MessageTW": "前往的羈絆劇情",
-        "MessageEN": "Go to 's Bond Story"
+        "MessageTW": "前往心的羈絆劇情",
+        "MessageEN": "Go to Kokoro's Bond Story"
     }
 ]

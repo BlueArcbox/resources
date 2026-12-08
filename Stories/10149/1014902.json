@@ -3,8 +3,8 @@
         "CharacterId": 10149,
         "MessageJP": "ココロ",
         "MessageKR": "코코로",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "心",
+        "MessageEN": "Kokoro"
     },
     {
         "MessageId": 101480110,
@@ -27,8 +27,8 @@
         "ImagePath": "",
         "MessageJP": "先日、当番でシャーレに伺った時",
         "MessageKR": "지난 번에 당번일로 샬레에 갔을 때",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "上次去夏萊擔任值日生時",
+        "MessageEN": "Last time I was Schale's Student Rep"
     },
     {
         "MessageId": 101490120,
@@ -39,8 +39,8 @@
         "ImagePath": "",
         "MessageJP": "素敵な曲が流れていましたよね",
         "MessageKR": "집무실에 틀어 두셨던 노래, 좋았었는데……",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "您在辦公室播放的那首歌很好聽……",
+        "MessageEN": "there was a song playing in the office that I liked..."
     },
     {
         "MessageId": 101490121,
@@ -51,8 +51,8 @@
         "ImagePath": "",
         "MessageJP": "よかったら、曲名を教えていただけますか？",
         "MessageKR": "혹시 제목을 알 수 있을까요?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "可以告訴我歌名嗎？",
+        "MessageEN": "Do you know what it was called?"
     },
     {
         "MessageId": 101490130,
@@ -62,9 +62,9 @@
         "MessageType": "Text",
         "ImagePath": "",
         "MessageJP": "あー……ごめん、あれはね",
-        "MessageKR": "아, 미안하지만 그 때 흘러나오던 곡은……\"",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageKR": "아, 미안하지만 그 때 흘러나오던 곡은……",
+        "MessageTW": "啊，抱歉，那時候播的歌……",
+        "MessageEN": "Ah, sorry, I'm not sure..."
     },
     {
         "MessageId": 101490140,
@@ -74,9 +74,9 @@
         "MessageType": "Text",
         "ImagePath": "",
         "MessageJP": "ラジオを流していただけだから、曲名までは私も……",
-        "MessageKR": "라디오의 방송을 틀어 두었던 거라, 나도 잘 모르는 곡이었어.\"",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageKR": "라디오의 방송을 틀어 두었던 거라, 나도 잘 모르는 곡이었어.",
+        "MessageTW": "是廣播節目裡放的，所以我也不知道歌名",
+        "MessageEN": "I was just playing the radio."
     },
     {
         "MessageId": 101490150,
@@ -87,8 +87,8 @@
         "ImagePath": "",
         "MessageJP": "そうだったんですか",
         "MessageKR": "아 그렇군요",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "啊，原來如此",
+        "MessageEN": "Ah, I see."
     },
     {
         "MessageId": 101490151,
@@ -99,8 +99,8 @@
         "ImagePath": "",
         "MessageJP": "残念ですが、仕方ないですね",
         "MessageKR": "아쉽지만 어쩔 수 없네요",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "雖然可惜，但也沒辦法",
+        "MessageEN": "Unfortunate, but it can't be helped."
     },
     {
         "MessageId": 101490152,
@@ -111,8 +111,8 @@
         "ImagePath": "",
         "MessageJP": "プレイリストに入れようと思っていたのですが",
         "MessageKR": "제목을 알게 된다면 제 플레이리스트에 추가해 둘까 했어서",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我本來想知道歌名後就加進播放清單裡",
+        "MessageEN": "I just wanted to add it to my playlist."
     },
     {
         "MessageId": 101490160,
@@ -123,8 +123,8 @@
         "ImagePath": "",
         "MessageJP": "歌を聴くのが好きなんだね",
         "MessageKR": "코코로는 노래 듣는 걸 좋아하는 구나.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "心很喜歡聽歌呢",
+        "MessageEN": "You really like music, don't you?"
     },
     {
         "MessageId": 101490170,
@@ -135,8 +135,8 @@
         "ImagePath": "",
         "MessageJP": "はい",
         "MessageKR": "아 넵",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "啊，是的",
+        "MessageEN": "Ah, yes."
     },
     {
         "MessageId": 101490171,
@@ -147,8 +147,8 @@
         "ImagePath": "",
         "MessageJP": "聴くのも好きですが……",
         "MessageKR": "듣는 것도 좋아하지만",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "雖然我確實喜歡聽……",
+        "MessageEN": "I like listening too, but..."
     },
     {
         "MessageId": 101490180,
@@ -159,8 +159,8 @@
         "ImagePath": "",
         "MessageJP": "そうですね",
         "MessageKR": "네",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "嗯",
+        "MessageEN": "Yeah"
     },
     {
         "MessageId": 101490181,
@@ -171,8 +171,8 @@
         "ImagePath": "",
         "MessageJP": "歌が、好きなんです",
         "MessageKR": "노래는 대부분 좋아하는 편이에요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "不過基本上大部分的歌我都喜歡",
+        "MessageEN": "I like most music."
     },
     {
         "MessageId": 101480187,
@@ -183,7 +183,7 @@
         "ImagePath": "",
         "MessageJP": "ココロの絆イベントへ",
         "MessageKR": "코코로의 인연스토리로",
-        "MessageTW": "前往的羈絆劇情",
-        "MessageEN": "Go to 's Bond Story"
+        "MessageTW": "前往心的羈絆劇情",
+        "MessageEN": "Go to Kokoro's Bond Story"
     }
 ]

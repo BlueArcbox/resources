@@ -3,8 +3,8 @@
         "CharacterId": 10150,
         "MessageJP": "コトネ",
         "MessageKR": "코토네",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "琴音",
+        "MessageEN": "Kotone"
     },
     {
         "MessageId": 101490120,
@@ -27,8 +27,8 @@
         "ImagePath": "",
         "MessageJP": "先生、今って忙しい？",
         "MessageKR": "선생님",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師",
+        "MessageEN": "Sensei"
     },
     {
         "MessageId": 101500130,
@@ -39,8 +39,8 @@
         "ImagePath": "",
         "MessageJP": "頼みたいことがあるんだけど",
         "MessageKR": "혹시 지금 많이 바빠?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "你現在忙嗎？",
+        "MessageEN": "Are you busy right now?"
     },
     {
         "MessageId": 101500140,
@@ -51,8 +51,8 @@
         "ImagePath": "",
         "MessageJP": "大丈夫、ちょうど休んでたところだよ",
         "MessageKR": "아니, 마침 쉬던 중이었어.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "不會，我正好在休息",
+        "MessageEN": "No, I'm taking a break right now."
     },
     {
         "MessageId": 101500140,
@@ -63,8 +63,8 @@
         "ImagePath": "",
         "MessageJP": "どうしたの、急に？",
         "MessageKR": "갑자기 왜?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "怎麼突然問這個？",
+        "MessageEN": "Why?"
     },
     {
         "MessageId": 101500150,
@@ -75,8 +75,8 @@
         "ImagePath": "",
         "MessageJP": "ごめん",
         "MessageKR": "음",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "嗯……",
+        "MessageEN": "um"
     },
     {
         "MessageId": 101500160,
@@ -87,8 +87,8 @@
         "ImagePath": "",
         "MessageJP": "何て書いてあるのか分からないや",
         "MessageKR": "뭐라고 써 있는지 하나도 모르겠는데",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我完全不知道自己打了什麼字",
+        "MessageEN": "I have no clue how this works"
     },
     {
         "MessageId": 101500170,
@@ -99,8 +99,8 @@
         "ImagePath": "",
         "MessageJP": "？？？",
         "MessageKR": "???",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "？？？",
+        "MessageEN": "???"
     },
     {
         "MessageId": 101500180,
@@ -111,8 +111,8 @@
         "ImagePath": "",
         "MessageJP": "変な文章になっちゃっても許してね",
         "MessageKR": "멋대로 말하더라도 양해해 줘",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "如果看到奇怪的訊息也麻煩你見諒",
+        "MessageEN": "But just bear with me, even if it writes something weird."
     },
     {
         "MessageId": 101500181,
@@ -123,8 +123,8 @@
         "ImagePath": "",
         "MessageJP": "今、音声入力してるから",
         "MessageKR": "지금 음성 인식 기능으로 모모톡을 쓰는 중이라",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "因為我現在是用語音輸入MomoTalk的訊息",
+        "MessageEN": "I'm typing with the voice-to-text feature right now."
     },
     {
         "MessageId": 101500190,
@@ -135,8 +135,8 @@
         "ImagePath": "",
         "MessageJP": "実は、先生に助けてほしくて",
         "MessageKR": "선생님의 도움이 필요해",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我需要老師幫忙",
+        "MessageEN": "I need your help, Sensei."
     },
     {
         "MessageId": 101500191,
@@ -147,8 +147,8 @@
         "ImagePath": "",
         "MessageJP": "いつもの本屋さんの前にいるんだけど",
         "MessageKR": "평소에 자주 가던 책방 앞인데",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我在平常常去的書店前面",
+        "MessageEN": "I'm in front of the bookstore I usually go to..."
     },
     {
         "MessageId": 101500192,
@@ -159,8 +159,8 @@
         "ImagePath": "",
         "MessageJP": "迷子になっちゃったみたい",
         "MessageKR": "미아가 되어버린 것 같아",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "不過好像迷路了",
+        "MessageEN": "But I think I got lost."
     },
     {
         "MessageId": 101500200,
@@ -171,8 +171,8 @@
         "ImagePath": "",
         "MessageJP": "……迷子？",
         "MessageKR": "……미아?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "……迷路？",
+        "MessageEN": "...Lost?"
     },
     {
         "MessageId": 101490207,
@@ -183,7 +183,7 @@
         "ImagePath": "",
         "MessageJP": "コトネの絆イベントへ",
         "MessageKR": "코토네의 인연스토리로",
-        "MessageTW": "前往的羈絆劇情",
-        "MessageEN": "Go to 's Bond Story"
+        "MessageTW": "前往琴音的羈絆劇情",
+        "MessageEN": "Go to Kotone's Bond Story"
     }
 ]

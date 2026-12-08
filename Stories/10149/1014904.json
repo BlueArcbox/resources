@@ -3,8 +3,8 @@
         "CharacterId": 10149,
         "MessageJP": "ココロ",
         "MessageKR": "코코로",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "心",
+        "MessageEN": "Kokoro"
     },
     {
         "MessageId": 101480290,
@@ -27,8 +27,8 @@
         "ImagePath": "",
         "MessageJP": "明日のダイビング見学ですが……",
         "MessageKR": "선생님.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師",
+        "MessageEN": "Sensei."
     },
     {
         "MessageId": 101490300,
@@ -39,8 +39,8 @@
         "ImagePath": "",
         "MessageJP": "何か暇つぶしになるようなものを持ってきてください",
         "MessageKR": "내일 다이빙 참관 오실 때는 시간을 때울 만한 소일거리를 가져오시는 걸 추천드릴게요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "明天來參觀潛水時，建議您帶一些能打發時間的東西",
+        "MessageEN": "You should bring something to help pass the time when you come to diving tomorrow!"
     },
     {
         "MessageId": 101490310,
@@ -51,8 +51,8 @@
         "ImagePath": "",
         "MessageJP": "本とか、ゲーム機とか",
         "MessageKR": "책이라던가, 간단한 오락기라던가",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "像是書本、簡單的遊戲機",
+        "MessageEN": "Like a book or a small game console."
     },
     {
         "MessageId": 101490311,
@@ -63,8 +63,8 @@
         "ImagePath": "",
         "MessageJP": "あるいは、先延ばしにしていたお仕事とか",
         "MessageKR": "혹은 미뤄둔 일감이라던가.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "或是拖著沒做的工作之類的",
+        "MessageEN": "Or work you've been putting off."
     },
     {
         "MessageId": 101490312,
@@ -75,8 +75,8 @@
         "ImagePath": "",
         "MessageJP": "水に入ってから2時間は出ない予定なので",
         "MessageKR": "아마 물에 들어가서 2시간 정도는 나오지 않을 예정이라서요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "因為我下水之後，大概兩個小時都不會上來",
+        "MessageEN": "I'll probably be underwater for around 2 hours"
     },
     {
         "MessageId": 101490320,
@@ -87,8 +87,8 @@
         "ImagePath": "",
         "MessageJP": "2時間もダイビング？",
         "MessageKR": "다이빙에 2시간이나 걸리는 거야?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "潛水要花兩個小時嗎？",
+        "MessageEN": "You're gonna be diving for 2 hours?!"
     },
     {
         "MessageId": 101490320,
@@ -99,8 +99,8 @@
         "ImagePath": "",
         "MessageJP": "そんなに深く潜るの……？",
         "MessageKR": "얼마나 깊이 잠수하려고……?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "你是打算潛多深……？",
+        "MessageEN": "How deep are you going...?"
     },
     {
         "MessageId": 101490330,
@@ -111,8 +111,8 @@
         "ImagePath": "",
         "MessageJP": "はい、いつもより少し深くまで潜る予定でもあるんですが……",
         "MessageKR": "물론 평소보다 조금 더 깊이 잠수하는 것도 있지만……",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "雖然確實會潛得比平常稍微深一點……",
+        "MessageEN": "I'll be diving a little deeper than usual."
     },
     {
         "MessageId": 101490331,
@@ -123,8 +123,8 @@
         "ImagePath": "",
         "MessageJP": "ここ数日、連続で潜っているので",
         "MessageKR": "요 며칠 동안 연속으로 다이빙을 해서요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "不過因為這幾天連續潛水的關係",
+        "MessageEN": "But I've been diving a lot the past couple of days."
     },
     {
         "MessageId": 101490332,
@@ -135,8 +135,8 @@
         "ImagePath": "",
         "MessageJP": "浮上に時間をかけて、減圧症を予防するんです",
         "MessageKR": "잠수병을 예방하기 위해 내일은 부상할 때 천천히 올라오려고요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "為了預防減壓症，明天上浮的時候我會放慢一點",
+        "MessageEN": "I need to ascend slowly tomorrow to prevent decompression sickness."
     },
     {
         "MessageId": 101490340,
@@ -147,8 +147,8 @@
         "ImagePath": "",
         "MessageJP": "長時間潜ると、逆に減圧症になるんじゃないの？",
         "MessageKR": "오래 잠수하면 오히려 잠수병이 심해지진 않아?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "潛水時間這麼長，減壓症不是反而會更嚴重嗎？",
+        "MessageEN": "Wouldn't being underwater that long make it worse?"
     },
     {
         "MessageId": 101490350,
@@ -159,8 +159,8 @@
         "ImagePath": "",
         "MessageJP": "いいえ。減圧症は急激な気圧変化で起こるものなので",
         "MessageKR": "아뇨. 잠수병은 갑작스러운 기압 차로 발생하는 병이기 때문에",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "不。造成減壓症的原因是氣壓的劇烈變化",
+        "MessageEN": "No, no. Decompression sickness is actually caused by rapid changes in air pressure."
     },
     {
         "MessageId": 101490351,
@@ -171,8 +171,8 @@
         "ImagePath": "",
         "MessageJP": "ゆっくり浮上したほうが安全なんですよ",
         "MessageKR": "시간을 오래 두고 천천히 부상하는 게 더 안전해요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "所以花更多時間慢慢上浮會比較安全",
+        "MessageEN": "So the slower I go, the safer."
     },
     {
         "MessageId": 101490360,
@@ -183,8 +183,8 @@
         "ImagePath": "",
         "MessageJP": "減圧チャンバーを使用するという手もありますが……",
         "MessageKR": "물론 감압 챔버를 사용하는 방법도 있지만……",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "當然也有使用減壓艙這個選擇……",
+        "MessageEN": "I could always use a decompression chamber too..."
     },
     {
         "MessageId": 101490361,
@@ -195,8 +195,8 @@
         "ImagePath": "",
         "MessageJP": "何はともあれ、明日もよろしくお願いします！",
         "MessageKR": "여하튼 내일도 잘 부탁드리겠습니다!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "總之，明天也請多多指教！",
+        "MessageEN": "Anyways, I'll be looking forward to tomorrow!"
     },
     {
         "MessageId": 101480377,
@@ -207,8 +207,8 @@
         "ImagePath": "",
         "MessageJP": "ココロの絆イベントへ",
         "MessageKR": "코코로의 인연스토리로",
-        "MessageTW": "前往的羈絆劇情",
-        "MessageEN": "Go to 's Bond Story"
+        "MessageTW": "前往心的羈絆劇情",
+        "MessageEN": "Go to Kokoro's Bond Story"
     },
     {
         "MessageId": 101490370,
@@ -219,8 +219,8 @@
         "ImagePath": "",
         "MessageJP": "この間は失礼しました……",
         "MessageKR": "그",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "那個……",
+        "MessageEN": "um"
     },
     {
         "MessageId": 101490371,
@@ -231,8 +231,8 @@
         "ImagePath": "",
         "MessageJP": "減圧症でボーッとして",
         "MessageKR": "지난 번에는 죄송했습니다",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "上次真的很抱歉",
+        "MessageEN": "I'm really sorry about what happened."
     },
     {
         "MessageId": 101490380,
@@ -243,8 +243,8 @@
         "ImagePath": "",
         "MessageJP": "なんか……",
         "MessageKR": "잠수병 때문에 정신이 혼미해서",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "減壓症讓我有點神智不清",
+        "MessageEN": "I was so disoriented"
     },
     {
         "MessageId": 101490381,
@@ -255,8 +255,8 @@
         "ImagePath": "",
         "MessageJP": "その、変なこと言っちゃって……",
         "MessageKR": "조금 이상한 소리를 했을지도",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "可能說了一些奇怪的話",
+        "MessageEN": "I might've said something weird."
     },
     {
         "MessageId": 101490390,
@@ -267,8 +267,8 @@
         "ImagePath": "",
         "MessageJP": "気にしないで！",
         "MessageKR": "괜찮아, 신경 쓰지 마.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "沒關係，別在意",
+        "MessageEN": "Don't apologize at all!"
     },
     {
         "MessageId": 101490390,
@@ -279,8 +279,8 @@
         "ImagePath": "",
         "MessageJP": "元はと言えば私のせいだから……",
         "MessageKR": "내 실수 탓에 벌어진 일이기도 하고……",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "而且事情會變成那樣，也是我的失誤……",
+        "MessageEN": "I feel so bad. Are you okay?"
     },
     {
         "MessageId": 101490400,
@@ -291,8 +291,8 @@
         "ImagePath": "",
         "MessageJP": "体調はもう大丈夫？",
         "MessageKR": "그나저나 이제는 괜찮은 거야?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "話說回來，你現在已經沒事了嗎？",
+        "MessageEN": "What's important is if you're feeling better now."
     },
     {
         "MessageId": 101490410,
@@ -303,8 +303,8 @@
         "ImagePath": "",
         "MessageJP": "すぐに減圧したので問題ありませんでした",
         "MessageKR": "네. 다행히 바로 감압을 해서 문제는 없었어요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "是的。幸好有馬上進行減壓，所以沒有大礙",
+        "MessageEN": "Yes. I decompressed immediately so I'm good to go."
     },
     {
         "MessageId": 101490411,
@@ -315,8 +315,8 @@
         "ImagePath": "",
         "MessageJP": "次はこんなことがないように……",
         "MessageKR": "다음 번에는 문제가 생기지 않도록",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "為了避免下次再出問題……",
+        "MessageEN": "Help me next time too,"
     },
     {
         "MessageId": 101490420,
@@ -327,8 +327,8 @@
         "ImagePath": "",
         "MessageJP": "いえ",
         "MessageKR": "아니",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "不",
+        "MessageEN": "to make sure we don't have any issues"
     },
     {
         "MessageId": 101490430,
@@ -339,8 +339,8 @@
         "ImagePath": "",
         "MessageJP": "また、何かあったら",
         "MessageKR": "다음 번에도 문제가 다시 생기면",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "如果下次又發生問題",
+        "MessageEN": "...no"
     },
     {
         "MessageId": 101490431,
@@ -351,8 +351,8 @@
         "ImagePath": "",
         "MessageJP": "先生が助けてくれると嬉しいです",
         "MessageKR": "선생님께서 도와주셔야 해요?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師也要來幫我哦？",
+        "MessageEN": "even if there is an issue, okay?"
     },
     {
         "MessageId": 101490440,
@@ -363,8 +363,8 @@
         "ImagePath": "",
         "MessageJP": "もちろん！",
         "MessageKR": "물론이지.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "那當然",
+        "MessageEN": "Of course."
     },
     {
         "MessageId": 101490450,
@@ -375,8 +375,8 @@
         "ImagePath": "",
         "MessageJP": "ふふ",
         "MessageKR": "후후",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "呵呵",
+        "MessageEN": "Fufu."
     },
     {
         "MessageId": 101490451,
@@ -387,7 +387,7 @@
         "ImagePath": "",
         "MessageJP": "ありがとうございます！",
         "MessageKR": "감사합니다!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "謝謝您！",
+        "MessageEN": "Thank you!"
     }
 ]

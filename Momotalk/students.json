@@ -11434,13 +11434,17 @@
             "/api/Avatars/Kivo/Released/10149.webp"
         ],
         "Name": {
+            "en": "Kokoro",
             "jp": "ココロ",
             "kr": "코코로",
+            "tw": "心",
             "zh": "心"
         },
         "Bio": {
+            "en": "Semper Paratus",
             "jp": "Semper Paratus",
             "kr": "Semper Paratus",
+            "tw": "Semper Paratus",
             "zh": "Semper Paratus"
         },
         "Nickname": [
@@ -11460,13 +11464,17 @@
             "/api/Avatars/Kivo/Released/10150.webp"
         ],
         "Name": {
+            "en": "Kotone",
             "jp": "コトネ",
             "kr": "코토네",
+            "tw": "琴音",
             "zh": "琴音"
         },
         "Bio": {
+            "en": "Into a wider and deeper sea",
             "jp": "広く、さらに深い海へ",
             "kr": "더 넓고 더 깊은 바다로",
+            "tw": "前往更寬廣深邃的大海",
             "zh": "向着更广阔，更深的海"
         },
         "Nickname": [
