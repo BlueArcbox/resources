@@ -2344,6 +2344,19 @@
             false
         ]
     },
+    "10155": {
+        "kivo_id": 566,
+        "avatar": "https://static.kivo.wiki/images/students/圆堂 志美子/魔法/Student_Portrait_CH0327_Collection.png",
+        "momotalk": "请“务必”在期限内归还书本。",
+        "name_en": "Shimiko",
+        "name_jp": "シミコ（マジカル）",
+        "name_zh": "志美子（魔法）",
+        "nicknames": [],
+        "sticker_download_flag": [
+            true,
+            false
+        ]
+    },
     "13000": {
         "kivo_id": 24,
         "gamekee_id": 66752,
