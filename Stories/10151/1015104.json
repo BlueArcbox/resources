@@ -3,8 +3,8 @@
         "CharacterId": 10151,
         "MessageJP": "アンナ",
         "MessageKR": "안나",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "杏奈",
+        "MessageEN": "Anna"
     },
     {
         "MessageId": 101500430,
@@ -27,8 +27,8 @@
         "ImagePath": "",
         "MessageJP": "先生、お聞きしたいことがあります",
         "MessageKR": "선생님, 문의드릴 게 있어요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師，我有件事想請教",
+        "MessageEN": "Sensei, there's something I'd like to ask you."
     },
     {
         "MessageId": 101510440,
@@ -39,8 +39,8 @@
         "ImagePath": "",
         "MessageJP": "シャーレに業務の協力を依頼したいのですが",
         "MessageKR": "샬레와 공무상 협업을 요청드리고 싶은데요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我想以公務名義請求夏萊協助",
+        "MessageEN": "I'd like to request a professional collaboration with Schale."
     },
     {
         "MessageId": 101510441,
@@ -51,8 +51,8 @@
         "ImagePath": "",
         "MessageJP": "どこに問い合わせればいいのか……",
         "MessageKR": "그걸 요청드리는 걸 어디에 문의해야 할지",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "但不知道該向哪裡詢問如何提出請求",
+        "MessageEN": "Where should I submit the request"
     },
     {
         "MessageId": 101510450,
@@ -63,8 +63,8 @@
         "ImagePath": "",
         "MessageJP": "そもそも、問い合わせていいのでしょうか？",
         "MessageKR": "어, 그러니까 그걸 문의하는 게 가능한지는…….",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "呃，應該說，不知道能不能詢問這件事……",
+        "MessageEN": "I mean, can I submit a request?"
     },
     {
         "MessageId": 101510451,
@@ -75,8 +75,8 @@
         "ImagePath": "",
         "MessageJP": "それに、問い合わせるにしたってどこに……",
         "MessageKR": "어디에 문의를 드려야",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "該向哪裡詢問呢",
+        "MessageEN": "Or where should I..."
     },
     {
         "MessageId": 101510460,
@@ -87,8 +87,8 @@
         "ImagePath": "",
         "MessageJP": "あ……",
         "MessageKR": "아…….",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "啊……",
+        "MessageEN": "Uh..."
     },
     {
         "MessageId": 101510470,
@@ -99,8 +99,8 @@
         "ImagePath": "",
         "MessageJP": "アンナ？",
         "MessageKR": "안나?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "杏奈？",
+        "MessageEN": "Anna?"
     },
     {
         "MessageId": 101510480,
@@ -111,8 +111,8 @@
         "ImagePath": "",
         "MessageJP": "すみません、先生。業務連絡にはまだ慣れてなくて……",
         "MessageKR": "죄송해요. 선생님. 공무상 연락하는 게 아직 어려워서……. ",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "對不起，老師，我還不太習慣處理公務聯絡……",
+        "MessageEN": "I apologize, Sensei. I still have a hard time talking about work. "
     },
     {
         "MessageId": 101510481,
@@ -123,8 +123,8 @@
         "ImagePath": "",
         "MessageJP": "緊張しちゃってるみたいです",
         "MessageKR": "긴장했나 봐요",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "好像有點緊張",
+        "MessageEN": "I got a little bit nervous."
     },
     {
         "MessageId": 101510490,
@@ -135,8 +135,8 @@
         "ImagePath": "",
         "MessageJP": "先生に協力を依頼したいのですが",
         "MessageKR": "일단 협업을 요청드리고 싶은데요",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "總之我想請求協助",
+        "MessageEN": "For starters, I'd like to request a collaboration."
     },
     {
         "MessageId": 101510491,
@@ -147,8 +147,8 @@
         "ImagePath": "",
         "MessageJP": "どこで先生にお願いしたらいいのか",
         "MessageKR": "그 협업 요청을 어디에 드려야 하는지를",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "關於該向哪裡提出協助請求",
+        "MessageEN": "So could I ask you"
     },
     {
         "MessageId": 101510492,
@@ -159,8 +159,8 @@
         "ImagePath": "",
         "MessageJP": "先生にお聞きしてもよろしいでしょうか？",
         "MessageKR": "선생님께 여쭤보아도 될까요",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "可以請教老師嗎",
+        "MessageEN": "where I should submit the collaboration request?"
     },
     {
         "MessageId": 101510500,
@@ -171,8 +171,8 @@
         "ImagePath": "",
         "MessageJP": "うあああ……ダメだぁ……",
         "MessageKR": "으아아아",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "嗚啊啊啊",
+        "MessageEN": "Aaaaah!"
     },
     {
         "MessageId": 101510510,
@@ -183,8 +183,8 @@
         "ImagePath": "",
         "MessageJP": "業務連絡って難しいよね",
         "MessageKR": "발신자: 선생님, 도장: 꽝!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "發信人：老師，蓋章：咚！",
+        "MessageEN": "Sender: Sensei. Stamp of approval: Bam!"
     },
     {
         "MessageId": 101510510,
@@ -195,8 +195,8 @@
         "ImagePath": "",
         "MessageJP": "心配しないで。何でも手伝うから！",
         "MessageKR": "걱정 마! 선생님이 도와줄게!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "別擔心！老師會幫你的！",
+        "MessageEN": "Don't worry. We'll do it together!"
     },
     {
         "MessageId": 101510520,
@@ -207,8 +207,8 @@
         "ImagePath": "",
         "MessageJP": "ありがとうございます……",
         "MessageKR": "감사합니다아…….",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "謝謝你……",
+        "MessageEN": "Thank you..."
     },
     {
         "MessageId": 101500537,
@@ -219,8 +219,8 @@
         "ImagePath": "",
         "MessageJP": "アンナの絆イベントへ",
         "MessageKR": "안나의 인연스토리로",
-        "MessageTW": "前往的羈絆劇情",
-        "MessageEN": "Go to 's Bond Story"
+        "MessageTW": "前往杏奈的羈絆劇情",
+        "MessageEN": "Go to Anna's Bond Story"
     },
     {
         "MessageId": 101510530,
@@ -231,8 +231,8 @@
         "ImagePath": "",
         "MessageJP": "資料の片付け、手伝っていただきありがとうございます！",
         "MessageKR": "선생님, 감사합니다!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師，謝謝你！",
+        "MessageEN": "Thank you, Sensei!"
     },
     {
         "MessageId": 101510540,
@@ -243,8 +243,8 @@
         "ImagePath": "",
         "MessageJP": "おかげですっきり整理できました",
         "MessageKR": "덕분에 정리가 잘 되었어요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "多虧你，整理得很順利",
+        "MessageEN": "You really helped me organize things."
     },
     {
         "MessageId": 101510541,
@@ -255,8 +255,8 @@
         "ImagePath": "",
         "MessageJP": "……ほんとに、いろんな意味で",
         "MessageKR": "이것저것, 여러 가지 의미로요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "在各方面都是",
+        "MessageEN": "Really, in more ways than one."
     },
     {
         "MessageId": 101510542,
@@ -267,8 +267,8 @@
         "ImagePath": "",
         "MessageJP": "見違えるほど綺麗になったので、資料を追加するのは気が引けますね",
         "MessageKR": "너무 잘 정리되어서, 새로 뭘 더하는 게 아까울 정도!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "整理得太好了，好到捨不得再添新東西！",
+        "MessageEN": "It's actually so well organized that I don't want to add anything new..."
     },
     {
         "MessageId": 101510550,
@@ -279,8 +279,8 @@
         "ImagePath": "",
         "MessageJP": "新しいものもどんどん増やしていこう！",
         "MessageKR": "새로운 것을 아깝다고 생각하지 말자!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "不要覺得添新東西很可惜！",
+        "MessageEN": "Don't worry so much!"
     },
     {
         "MessageId": 101510560,
@@ -291,8 +291,8 @@
         "ImagePath": "",
         "MessageJP": "きっとどれも楽しいはずだよ！",
         "MessageKR": "그것들도 분명 즐거울 테니까! ",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "那些一定也會很有趣的！",
+        "MessageEN": "It'll be fine either way! "
     },
     {
         "MessageId": 101510570,
@@ -303,8 +303,8 @@
         "ImagePath": "",
         "MessageJP": "あっ",
         "MessageKR": "앗,",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "啊",
+        "MessageEN": "Ah."
     },
     {
         "MessageId": 101510571,
@@ -315,8 +315,8 @@
         "ImagePath": "",
         "MessageJP": "はい！",
         "MessageKR": "네!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "嗯！",
+        "MessageEN": "Yes!"
     },
     {
         "MessageId": 101510572,
@@ -327,8 +327,8 @@
         "ImagePath": "",
         "MessageJP": "たしかに、そうですね！",
         "MessageKR": "분명 그럴 거예요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "一定會的",
+        "MessageEN": "I'm sure it will be."
     },
     {
         "MessageId": 101510580,
@@ -339,7 +339,7 @@
         "ImagePath": "",
         "MessageJP": "これからもよろしくお願いします、先生！",
         "MessageKR": "잘 부탁드려요. 선생님.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "今後也請多多指教，老師",
+        "MessageEN": "I'll be counting on you, Sensei."
     }
 ]

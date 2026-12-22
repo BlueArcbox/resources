@@ -3,8 +3,8 @@
         "CharacterId": 10151,
         "MessageJP": "アンナ",
         "MessageKR": "안나",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "杏奈",
+        "MessageEN": "Anna"
     },
     {
         "MessageId": 101500010,
@@ -27,8 +27,8 @@
         "ImagePath": "",
         "MessageJP": "こんにちは、先生",
         "MessageKR": "선생님, 안녕하세요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師，你好",
+        "MessageEN": "Hello, Sensei."
     },
     {
         "MessageId": 101510020,
@@ -39,8 +39,8 @@
         "ImagePath": "",
         "MessageJP": "183号特別クラス学級委員長の仁木アンナです",
         "MessageKR": "183호 특별반 반장, 니키 안나입니다.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我是183號特別班的班長，仁木杏奈",
+        "MessageEN": "This is Niki Anna, the president of Spec Ops No. 183."
     },
     {
         "MessageId": 101510021,
@@ -51,8 +51,8 @@
         "ImagePath": "",
         "MessageJP": "覚えていますか？",
         "MessageKR": "아, 혹시 기억나지 않으신다면,",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "啊，如果你不記得的話",
+        "MessageEN": "If you don't remember me by some chance,"
     },
     {
         "MessageId": 101510022,
@@ -63,8 +63,8 @@
         "ImagePath": "",
         "MessageJP": "アカデミー主席活動会員で、連邦名誉発明家の……",
         "MessageKR": "아카데미 수석 활동 회원, 연방 명예 발명가에……",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我是學院首席活動會員、聯邦榮譽發明家……",
+        "MessageEN": "I am an esteemed senior member of the student body, honorary federal inventor"
     },
     {
         "MessageId": 101510030,
@@ -75,8 +75,8 @@
         "ImagePath": "",
         "MessageJP": "こんにちは、アンナ！",
         "MessageKR": "안녕, 안나!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "嗨，杏奈！",
+        "MessageEN": "Hi, Anna!"
     },
     {
         "MessageId": 101510030,
@@ -87,8 +87,8 @@
         "ImagePath": "",
         "MessageJP": "もちろん覚えてるよ！",
         "MessageKR": "잊을 리가 없지!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我怎麼可能忘記！",
+        "MessageEN": "I could never forget you!"
     },
     {
         "MessageId": 101510040,
@@ -99,8 +99,8 @@
         "ImagePath": "",
         "MessageJP": "ありがとうございます！",
         "MessageKR": "기억해 주셨군요, 감사합니다!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "你還記得我啊，謝謝你！",
+        "MessageEN": "You did remember me. Thank you, Sensei!"
     },
     {
         "MessageId": 101510041,
@@ -111,8 +111,8 @@
         "ImagePath": "",
         "MessageJP": "実は興味深い論文がありまして",
         "MessageKR": "다름이 아니라, 흥미로운 논문을 읽었어요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "其實我讀到了一篇很有意思的論文",
+        "MessageEN": "Anyways, I read an interesting paper."
     },
     {
         "MessageId": 101510050,
@@ -123,8 +123,8 @@
         "ImagePath": "",
         "MessageJP": "子犬たちはお互いに甘噛みをして遊びながら",
         "MessageKR": "어린 강아지들은 서로 물고 놀잖아요?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "小狗不是會互相咬著玩嗎？",
+        "MessageEN": "Puppies play by biting each other, right?"
     },
     {
         "MessageId": 101510051,
@@ -135,8 +135,8 @@
         "ImagePath": "",
         "MessageJP": "痛みを学習するのだそうです",
         "MessageKR": "그러면서 '아파!'라고 알게 되는 거래요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "牠們會在玩鬧中學到「好痛！」",
+        "MessageEN": "And that's how they learn to be gentle with each other."
     },
     {
         "MessageId": 101510052,
@@ -147,8 +147,8 @@
         "ImagePath": "",
         "MessageJP": "そうしないと攻撃的になってしまうのだとか！",
         "MessageKR": "그렇지 않으면 공격적인 성향이 된다고 하더라고요!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "聽說如果不這麼做，就會變得有攻擊性！",
+        "MessageEN": "Otherwise, they will grow up with an aggressive personality!"
     },
     {
         "MessageId": 101510060,
@@ -159,8 +159,8 @@
         "ImagePath": "",
         "MessageJP": "社会化の重要なプロセスというわけですね",
         "MessageKR": "사회화의 중요한 과정인 거예요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "這是社會化的重要過程",
+        "MessageEN": "It's an important process of socialization."
     },
     {
         "MessageId": 101510070,
@@ -171,8 +171,8 @@
         "ImagePath": "",
         "MessageJP": "確かに興味深いね！",
         "MessageKR": "흥미로운 논문인걸!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "真是有意思的論文！",
+        "MessageEN": "How interesting!"
     },
     {
         "MessageId": 101510080,
@@ -183,8 +183,8 @@
         "ImagePath": "",
         "MessageJP": "子犬の写真もたくさんあって可愛いですよ",
         "MessageKR": "강아지 사진도 많아서 재밌었어요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "裡面還有很多小狗的照片，很有趣哦",
+        "MessageEN": "It included a lot of photos of puppies, so that was a plus."
     },
     {
         "MessageId": 101510081,
@@ -195,8 +195,8 @@
         "ImagePath": "",
         "MessageJP": "一緒に読みませんか？",
         "MessageKR": "같이 읽어보실래요?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "要一起讀嗎？",
+        "MessageEN": "Would you like to read it too?"
     },
     {
         "MessageId": 101500097,
@@ -207,8 +207,8 @@
         "ImagePath": "",
         "MessageJP": "アンナの絆イベントへ",
         "MessageKR": "안나의 인연스토리로",
-        "MessageTW": "前往的羈絆劇情",
-        "MessageEN": "Go to 's Bond Story"
+        "MessageTW": "前往杏奈的羈絆劇情",
+        "MessageEN": "Go to Anna's Bond Story"
     },
     {
         "MessageId": 101510090,
@@ -219,8 +219,8 @@
         "ImagePath": "",
         "MessageJP": "先生、ご協力ありがとうございます！",
         "MessageKR": "선생님, 감사합니다!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師，謝謝你！",
+        "MessageEN": "Thank you, Sensei!"
     },
     {
         "MessageId": 101510100,
@@ -231,8 +231,8 @@
         "ImagePath": "",
         "MessageJP": "おかげさまで、十分な研究データが揃いました",
         "MessageKR": "충분한 연구 데이터를 쌓았어요!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我累積了足夠的研究資料！",
+        "MessageEN": "I was able to get enough research data thanks to you!"
     },
     {
         "MessageId": 101510101,
@@ -243,8 +243,8 @@
         "ImagePath": "",
         "MessageJP": "適切な力加減が分かってきた気がします",
         "MessageKR": "보다 설득력이 올라간 기분이네요!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "感覺變得更有說服力了！",
+        "MessageEN": "I've improved my persuasion skills immensely!"
     },
     {
         "MessageId": 101510110,
@@ -255,8 +255,8 @@
         "ImagePath": "",
         "MessageJP": "お忙しいところ時間を割いていただき、感謝します",
         "MessageKR": "곤란하셨을 텐데, 어울려주셔서 감사합니다.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "讓你為難了，謝謝你願意陪我",
+        "MessageEN": "I'm sure it wasn't easy, so thank you."
     },
     {
         "MessageId": 101510120,
@@ -265,10 +265,10 @@
         "NextId": 101510130,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageJP": "友達のために、アンナはえらいね！",
+        "MessageJP": "\"友達のために、アンナはえらいね！\"",
         "MessageKR": "\"친구를 다치지 않게 하려는 안나, 기특해!\"",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "「為了不傷害朋友而努力的杏奈，真乖！」",
+        "MessageEN": "\"Anna, I'm so proud of you for trying to not hurt your friend!\""
     },
     {
         "MessageId": 101510130,
@@ -277,10 +277,10 @@
         "NextId": 101510140,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageJP": "先生として当然だよ！",
+        "MessageJP": "\"先生として当然だよ！\" ",
         "MessageKR": "\"당연히 선생님이 도와줘야지!\" ",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "「老師當然要幫忙！」",
+        "MessageEN": "\"Of course Sensei will help you!\" "
     },
     {
         "MessageId": 101510140,
@@ -291,8 +291,8 @@
         "ImagePath": "",
         "MessageJP": "と、友達のためではありません！",
         "MessageKR": "그, 그런 거 아니에요!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "才，才不是那樣！",
+        "MessageEN": "Th-That's not it!"
     },
     {
         "MessageId": 101510141,
@@ -303,8 +303,8 @@
         "ImagePath": "",
         "MessageJP": "ケガをさせたら、ルール違反になってしまうので……",
         "MessageKR": "진짜 다치게 하면 룰 위반이니까 그런 것뿐이에요!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "只是因為真的弄傷對方會違反規則而已！",
+        "MessageEN": "Hurting someone is a real infraction! That's all!"
     },
     {
         "MessageId": 101510150,
@@ -315,8 +315,8 @@
         "ImagePath": "",
         "MessageJP": "でも……",
         "MessageKR": "그래도,",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "不過",
+        "MessageEN": "Anyways,"
     },
     {
         "MessageId": 101510151,
@@ -327,8 +327,8 @@
         "ImagePath": "",
         "MessageJP": "温かいお言葉、ありがとうございます",
         "MessageKR": "항상 좋게 봐주셔서 감사합니다.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "謝謝你總是這麼看好我",
+        "MessageEN": "thanks for always looking at me in the best light possible."
     },
     {
         "MessageId": 101510152,
@@ -339,7 +339,7 @@
         "ImagePath": "",
         "MessageJP": "では、また！",
         "MessageKR": "다음에 뵙겠습니다!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "下次見！",
+        "MessageEN": "I'll see you next time!"
     }
 ]

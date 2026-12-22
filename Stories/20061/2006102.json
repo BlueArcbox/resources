@@ -3,8 +3,8 @@
         "CharacterId": 20061,
         "MessageJP": "カスミ（水着）",
         "MessageKR": "카스미(수영복)",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "佳澄（泳裝）",
+        "MessageEN": "Kasumi (Swimsuit)"
     },
     {
         "MessageId": 200600150,
@@ -27,8 +27,8 @@
         "ImagePath": "",
         "MessageJP": "予定は空いているかね？",
         "MessageKR": "선생님\\~",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師～",
+        "MessageEN": "Sensei!"
     },
     {
         "MessageId": 200610160,
@@ -39,8 +39,8 @@
         "ImagePath": "",
         "MessageJP": "前に旅行の準備を手伝ってくれただろう？",
         "MessageKR": "아니, 전에 여행 준비 도와줬잖아?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "之前你不是幫我準備旅行嗎？",
+        "MessageEN": "Remember how you helped me prepare for a trip before?"
     },
     {
         "MessageId": 200610161,
@@ -51,8 +51,8 @@
         "ImagePath": "",
         "MessageJP": "今日がその日なんだ",
         "MessageKR": "실은 그게 오늘이라서.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "其實就是今天出發。",
+        "MessageEN": "The thing is, it's today."
     },
     {
         "MessageId": 200610162,
@@ -63,8 +63,8 @@
         "ImagePath": "",
         "MessageJP": "世話になりっぱなしという訳にもいかないのでな",
         "MessageKR": "일방적으로 도움받기도 좀 그렇고.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "一直單方面受你照顧也不太好意思。",
+        "MessageEN": "And I don't like how it's always ME getting help from YOU."
     },
     {
         "MessageId": 200610170,
@@ -75,8 +75,8 @@
         "ImagePath": "",
         "MessageJP": "先生をゲストとして招待しよう",
         "MessageKR": "모처럼이니까 첫 손님으로 선생님을 초대할까 하는데.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "難得有機會，我想邀請老師當第一位客人。",
+        "MessageEN": "And as the occasion arises, I thought I could invite you as my first guest."
     },
     {
         "MessageId": 200610180,
@@ -87,8 +87,8 @@
         "ImagePath": "",
         "MessageJP": "私が混ざっていいの？",
         "MessageKR": "괜찮겠어?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我去真的沒問題嗎？",
+        "MessageEN": "Are you sure that'll be okay?"
     },
     {
         "MessageId": 200610180,
@@ -99,8 +99,8 @@
         "ImagePath": "",
         "MessageJP": "部活の旅行じゃなかった？",
         "MessageKR": "부원들이랑 여행 아니야?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "不是部員們的旅行嗎？",
+        "MessageEN": "Aren't you going with your club members?"
     },
     {
         "MessageId": 200610190,
@@ -111,8 +111,8 @@
         "ImagePath": "",
         "MessageJP": "先生なら大歓迎だとも",
         "MessageKR": "괜찮아, 괜찮아\\~",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "沒問題、沒問題～",
+        "MessageEN": "It's fine, it's fine!"
     },
     {
         "MessageId": 200610191,
@@ -123,8 +123,8 @@
         "ImagePath": "",
         "MessageJP": "この話を聞いて",
         "MessageKR": "오히려 첫 손님으로 선생님이 올지 모른다고 하니까",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "反而一聽說老師可能會成為第一位客人，",
+        "MessageEN": "Everyone's pumped about the idea that"
     },
     {
         "MessageId": 200610200,
@@ -135,8 +135,8 @@
         "ImagePath": "",
         "MessageJP": "部員は舞い上がっているぞ",
         "MessageKR": "다들 텐션이 올라가 버려서 말이야.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "大家都興奮起來了。",
+        "MessageEN": "you'll be our first guest."
     },
     {
         "MessageId": 200610201,
@@ -147,8 +147,8 @@
         "ImagePath": "",
         "MessageJP": "これでもしも来なかったらどうなることやら……",
         "MessageKR": "이제는 안 오면 큰일이라고?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "現在你要是不來可就糟了喔？",
+        "MessageEN": "So you'll actually cause me more problems if you don't come than if you do at this point."
     },
     {
         "MessageId": 200600217,
@@ -159,8 +159,8 @@
         "ImagePath": "",
         "MessageJP": "カスミ（水着）の絆イベントへ",
         "MessageKR": "카스미(수영복)의 인연스토리로",
-        "MessageTW": "前往的羈絆劇情",
-        "MessageEN": "Go to 's Bond Story"
+        "MessageTW": "前往佳澄（泳裝）的羈絆劇情",
+        "MessageEN": "Go to Kasumi (Swimsuit)'s Bond Story"
     },
     {
         "MessageId": 200610210,
@@ -171,8 +171,8 @@
         "ImagePath": "",
         "MessageJP": "先生",
         "MessageKR": "선생님.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師。",
+        "MessageEN": "Sensei."
     },
     {
         "MessageId": 200610220,
@@ -183,8 +183,8 @@
         "ImagePath": "",
         "MessageJP": "ちゃんと帰れたか？",
         "MessageKR": "무사히 돌아갔어?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "你平安回去了嗎？",
+        "MessageEN": "Did you get back safely?"
     },
     {
         "MessageId": 200610230,
@@ -195,8 +195,8 @@
         "ImagePath": "",
         "MessageJP": "すごく怒られました",
         "MessageKR": "무지 혼났습니다.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "被狠狠罵了一頓。",
+        "MessageEN": "I was thoroughly scolded."
     },
     {
         "MessageId": 200610230,
@@ -207,8 +207,8 @@
         "ImagePath": "",
         "MessageJP": "なんとかね",
         "MessageKR": "어떻게든.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "勉強算是吧。",
+        "MessageEN": "Somehow."
     },
     {
         "MessageId": 200610240,
@@ -219,8 +219,8 @@
         "ImagePath": "",
         "MessageJP": "巻き込んでしまってすまなかった",
         "MessageKR": "아니, 진짜 미안하네.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "真的很抱歉。",
+        "MessageEN": "I'm really sorry."
     },
     {
         "MessageId": 200610241,
@@ -231,8 +231,8 @@
         "ImagePath": "",
         "MessageJP": "借りを返すつもりが増えてしまったな",
         "MessageKR": "빚을 갚으려다가 더 써버렸네.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "原本想還人情，結果反而欠得更多了。",
+        "MessageEN": "I was trying to repay you, but I just put myself into more debt."
     },
     {
         "MessageId": 200610242,
@@ -243,7 +243,7 @@
         "ImagePath": "",
         "MessageJP": "この埋め合わせは改めて必ず",
         "MessageKR": "나중에 꼭 벌충하게 해줘.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "之後一定要讓我補償你。",
+        "MessageEN": "Let me make it up to you. Really."
     }
 ]

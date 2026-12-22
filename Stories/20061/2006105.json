@@ -3,8 +3,8 @@
         "CharacterId": 20061,
         "MessageJP": "カスミ（水着）",
         "MessageKR": "카스미(수영복)",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "佳澄（泳裝）",
+        "MessageEN": "Kasumi (Swimsuit)"
     },
     {
         "MessageId": 200600470,
@@ -27,8 +27,8 @@
         "ImagePath": "",
         "MessageJP": "まったく……",
         "MessageKR": "아\\~",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "啊～",
+        "MessageEN": "Ah!"
     },
     {
         "MessageId": 200610480,
@@ -39,8 +39,8 @@
         "ImagePath": "",
         "MessageJP": "お礼とはこんなにも難しいものだっただろうか？",
         "MessageKR": "참, 이게 답례 한 번이 이렇게 어렵나?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "真是的，回個禮有這麼難嗎？",
+        "MessageEN": "It's so hard to return a favor!"
     },
     {
         "MessageId": 200610481,
@@ -51,8 +51,8 @@
         "ImagePath": "",
         "MessageJP": "それで……",
         "MessageKR": "선생님",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師。",
+        "MessageEN": "Sensei"
     },
     {
         "MessageId": 200610482,
@@ -63,8 +63,8 @@
         "ImagePath": "",
         "MessageJP": "先生",
         "MessageKR": "그, 있잖아.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "那個，我說啊。",
+        "MessageEN": "Well, you know."
     },
     {
         "MessageId": 200610490,
@@ -75,8 +75,8 @@
         "ImagePath": "",
         "MessageJP": "大丈夫だよ",
         "MessageKR": "괜찮아, 괜찮아.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "沒關係、沒關係。",
+        "MessageEN": "It's fine, I'm happy to see you today!"
     },
     {
         "MessageId": 200610490,
@@ -87,8 +87,8 @@
         "ImagePath": "",
         "MessageJP": "今日はどこで待ち合わせる？",
         "MessageKR": "오늘은 어디서 만나?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "今天要在哪裡碰面？",
+        "MessageEN": "Where are we meeting today?"
     },
     {
         "MessageId": 200610500,
@@ -99,8 +99,8 @@
         "ImagePath": "",
         "MessageJP": "地図を送ろう",
         "MessageKR": "일단, 주소 보낼게.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "總之，我先把地址傳給你。",
+        "MessageEN": "I'll send you the address."
     },
     {
         "MessageId": 200600517,
@@ -111,8 +111,8 @@
         "ImagePath": "",
         "MessageJP": "カスミ（水着）の絆イベントへ",
         "MessageKR": "카스미(수영복)의 인연스토리로",
-        "MessageTW": "前往的羈絆劇情",
-        "MessageEN": "Go to 's Bond Story"
+        "MessageTW": "前往佳澄（泳裝）的羈絆劇情",
+        "MessageEN": "Go to Kasumi (Swimsuit)'s Bond Story"
     },
     {
         "MessageId": 200610510,
@@ -123,8 +123,8 @@
         "ImagePath": "",
         "MessageJP": "他でもない先生のことだ",
         "MessageKR": "선생님.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師。\u200b",
+        "MessageEN": "Sensei."
     },
     {
         "MessageId": 200610511,
@@ -135,8 +135,8 @@
         "ImagePath": "",
         "MessageJP": "万が一など無いと思っている",
         "MessageKR": "선생님이니까 만에 하나라도 그런 경우는 없다고 생각할게.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "因為是老師，我相信萬一也不會發生那種事。",
+        "MessageEN": "Since it's you, I'll assume this situation will never happen."
     },
     {
         "MessageId": 200610520,
@@ -147,8 +147,8 @@
         "ImagePath": "",
         "MessageJP": "だから今日の話がどこからか聞こえてきたら……",
         "MessageKR": "하지만, 오늘 이야기가 어디선가 들려오면.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "不過，如果今天的事情從哪裡傳出去，",
+        "MessageEN": "But if I hear about what happened today..."
     },
     {
         "MessageId": 200610521,
@@ -159,8 +159,8 @@
         "ImagePath": "",
         "MessageJP": "まずは先生の無事を確認することだろう",
         "MessageKR": "……우선 선생님의 무사를 확인해야 하려나?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "……或許我該先確認老師是否平安？",
+        "MessageEN": "...Should I assume something terrible has happened to you?"
     },
     {
         "MessageId": 200610530,
@@ -171,8 +171,8 @@
         "ImagePath": "",
         "MessageJP": "怖っ！",
         "MessageKR": "무셔!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "好可怕！",
+        "MessageEN": "That's scary!"
     },
     {
         "MessageId": 200610530,
@@ -183,8 +183,8 @@
         "ImagePath": "",
         "MessageJP": "重っ！",
         "MessageKR": "무거워!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "好沉重！",
+        "MessageEN": "That's heavy!"
     },
     {
         "MessageId": 200610540,
@@ -195,8 +195,8 @@
         "ImagePath": "",
         "MessageJP": "冗談だ",
         "MessageKR": "농담이야, 농담.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "開玩笑的、開玩笑的。",
+        "MessageEN": "Just kidding, just kidding."
     },
     {
         "MessageId": 200610541,
@@ -207,7 +207,7 @@
         "ImagePath": "",
         "MessageJP": "信じているからな",
         "MessageKR": "믿으니까 한 말이니까.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "因為信任你才這麼說。",
+        "MessageEN": "I only said that because I trust you."
     }
 ]

@@ -11494,13 +11494,17 @@
             "/api/Avatars/Kivo/Released/20061.webp"
         ],
         "Name": {
+            "en": "Kasumi (Swimsuit)",
             "jp": "カスミ（水着）",
             "kr": "카스미(수영복)",
+            "tw": "佳澄（泳裝）",
             "zh": "霞（泳装）"
         },
         "Bio": {
+            "en": "Hot springs are a gift humanity has bestowed upon itself.",
             "jp": "温泉は人類による自らへの贈り物だ",
             "kr": "온천은 인류가 스스로에게 선사한 선물이지.",
+            "tw": "溫泉是人類獻給自己的禮物",
             "zh": ""
         },
         "Nickname": [
@@ -11523,13 +11527,17 @@
             "/api/Avatars/Kivo/Released/10151.webp"
         ],
         "Name": {
+            "en": "Anna",
             "jp": "アンナ",
             "kr": "안나",
+            "tw": "杏奈",
             "zh": "安娜"
         },
         "Bio": {
+            "en": "Always open to work-related inquiries.",
             "jp": "お仕事に関するご連絡ならいつでも。",
             "kr": "업무 연락 항시 환영합니다.",
+            "tw": "隨時歡迎聯絡公事。",
             "zh": "随时接受业务相关的联络。"
         },
         "Nickname": [
@@ -11549,13 +11557,17 @@
             "/api/Avatars/Kivo/Released/20062.webp"
         ],
         "Name": {
+            "en": "Erina",
             "jp": "エリナ",
             "kr": "에리나",
+            "tw": "惠理奈",
             "zh": "叶莲娜"
         },
         "Bio": {
+            "en": "No work-related messages!",
             "jp": "業務連絡禁止！",
             "kr": "업무 연락 사절!",
+            "tw": "謝絕工作聯絡！",
             "zh": "禁止业务联络！"
         },
         "Nickname": [

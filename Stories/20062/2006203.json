@@ -3,8 +3,8 @@
         "CharacterId": 20062,
         "MessageJP": "エリナ",
         "MessageKR": "에리나",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "惠理奈",
+        "MessageEN": "Erina"
     },
     {
         "MessageId": 200610280,
@@ -27,8 +27,8 @@
         "ImagePath": "",
         "MessageJP": "外出許可、きたあああーー！！",
         "MessageKR": "외출권 땄다아아아앗!!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "拿到外出許可啦啊啊啊！！",
+        "MessageEN": "I got my outing passssssss!!!!!"
     },
     {
         "MessageId": 200620290,
@@ -39,8 +39,8 @@
         "ImagePath": "",
         "MessageJP": "先生、特大のリアクションをお願いします！",
         "MessageKR": "선생님, 특대 반응 부탁드립니다.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師，請給我一個超大的反應",
+        "MessageEN": "Sensei, please give me an extra-enthusiastic response."
     },
     {
         "MessageId": 200620300,
@@ -51,8 +51,8 @@
         "ImagePath": "",
         "MessageJP": "うおおお！すごい！！",
         "MessageKR": "우오오오오!! 외출권이라니!! 멋져!!!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "嗚哦哦哦哦！！居然是外出許可！！太棒了！！！",
+        "MessageEN": "YAYYY! OUTING PASS!! WOW!!"
     },
     {
         "MessageId": 200620310,
@@ -63,8 +63,8 @@
         "ImagePath": "",
         "MessageJP": "すごいけど、どうやってもらったの？",
         "MessageKR": "멋지긴 한데! 외출은 어떻게 따낸 거야?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "是很棒沒錯！但你是怎麼拿到外出許可的？",
+        "MessageEN": "AMAZING! How did you get one?!"
     },
     {
         "MessageId": 200620320,
@@ -75,8 +75,8 @@
         "ImagePath": "",
         "MessageJP": "ふっふっふ",
         "MessageKR": "훗훗훗훗훗",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "哼哼哼",
+        "MessageEN": "Fufufufufufu"
     },
     {
         "MessageId": 200620321,
@@ -87,8 +87,8 @@
         "ImagePath": "",
         "MessageJP": "研究目的、というやつです",
         "MessageKR": "연구 목적 출장이죠! 훗훗훗",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "是為了研究而出差！哼哼哼",
+        "MessageEN": "A business trip for research purposes! Fufufu."
     },
     {
         "MessageId": 200620330,
@@ -99,8 +99,8 @@
         "ImagePath": "",
         "MessageJP": "先生も来てください！損はさせませんので！",
         "MessageKR": "선생님도 오세요! 같이 다니면 진짜 좋을 거예요!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師也來吧！一起去一定很棒！",
+        "MessageEN": "It'd be great if you could join me, Sensei!"
     },
     {
         "MessageId": 200620340,
@@ -111,8 +111,8 @@
         "ImagePath": "",
         "MessageJP": "すぐ行くね！",
         "MessageKR": "바로 갈게!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我馬上過去！",
+        "MessageEN": "I'm already on my way!"
     },
     {
         "MessageId": 200620350,
@@ -123,8 +123,8 @@
         "ImagePath": "",
         "MessageJP": "やりぃ！！",
         "MessageKR": "끼얏호우!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "太好啦！",
+        "MessageEN": "Yippeee!"
     },
     {
         "MessageId": 200610367,
@@ -135,8 +135,8 @@
         "ImagePath": "",
         "MessageJP": "エリナの絆イベントへ",
         "MessageKR": "에리나의 인연스토리로",
-        "MessageTW": "前往的羈絆劇情",
-        "MessageEN": "Go to 's Bond Story"
+        "MessageTW": "前往惠理奈的羈絆劇情",
+        "MessageEN": "Go to Erina's Bond Story"
     },
     {
         "MessageId": 200620360,
@@ -147,8 +147,8 @@
         "ImagePath": "",
         "MessageJP": "研究倫理の勉強中なんですけど",
         "MessageKR": "연구 윤리 공부 중인데요,",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我正在讀研究倫理",
+        "MessageEN": "I'm studying research ethics right now,"
     },
     {
         "MessageId": 200620370,
@@ -159,8 +159,8 @@
         "ImagePath": "",
         "MessageJP": "先生のことを思い出して連絡してみました",
         "MessageKR": "선생님 생각나서 연락드려요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "想到老師就聯絡你了",
+        "MessageEN": "and it made me think of you!"
     },
     {
         "MessageId": 200620380,
@@ -171,8 +171,8 @@
         "ImagePath": "",
         "MessageJP": "すごく大事な勉強だよね、えらい！",
         "MessageKR": "연구 윤리는 아주 중요하지! 기특해!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "研究倫理很重要！真乖！",
+        "MessageEN": "Ethics are very important! Great job!"
     },
     {
         "MessageId": 200620390,
@@ -183,8 +183,8 @@
         "ImagePath": "",
         "MessageJP": "報告書は無事通った？",
         "MessageKR": "보고서는 잘 통과됐어?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "報告順利通過了嗎？",
+        "MessageEN": "Did your report get approved?"
     },
     {
         "MessageId": 200620400,
@@ -195,8 +195,8 @@
         "ImagePath": "",
         "MessageJP": "いえ",
         "MessageKR": "아뇨",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "沒有",
+        "MessageEN": "No."
     },
     {
         "MessageId": 200620401,
@@ -205,10 +205,10 @@
         "NextId": 200620402,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageJP": "鉛筆で書いた跡が残ってて……バレちゃいました",
+        "MessageJP": "鉛筆で書いた跡が残ってて……バレちゃいました。",
         "MessageKR": "연필로 쓴 자국이 남아서 원래 연구 목표가 뭐였는지 들켰거든요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "因為留下了鉛筆寫過的痕跡，原本的研究目標被發現了",
+        "MessageEN": "They decoded my pencil marks and found out my original goals."
     },
     {
         "MessageId": 200620402,
@@ -219,8 +219,8 @@
         "ImagePath": "",
         "MessageJP": "今、ツルツルのブラウスとヒアリパンツ、分解されるコートを着て",
         "MessageKR": "그래서 미끌미끌한 블라우스에 불개미 바지에 분해되는 코트 입고",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "所以我現在穿著滑溜溜的襯衫、紅火蟻褲子和會分解的外套",
+        "MessageEN": "Which is why I'm currently wearing a slippery blouse, fire-ant pants, a decomposable coat,"
     },
     {
         "MessageId": 200620403,
@@ -231,8 +231,8 @@
         "ImagePath": "",
         "MessageJP": "研究倫理の本を精読してます",
         "MessageKR": "연구 윤리 책 강제로 정독하고 있어요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "被迫仔細閱讀研究倫理的書",
+        "MessageEN": "and being forced to read a book about research ethics."
     },
     {
         "MessageId": 200620410,
@@ -243,8 +243,8 @@
         "ImagePath": "",
         "MessageJP": "ベッドから3回落ちたし寒いしチクチクします",
         "MessageKR": "침대에서 세 번 떨어졌고, 춥고, 따가워요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我從床上掉下來三次，又冷又刺痛",
+        "MessageEN": "I've fallen off my bed 3 times. It's cold. It hurts."
     },
     {
         "MessageId": 200620411,
@@ -255,8 +255,8 @@
         "ImagePath": "",
         "MessageJP": "助けてください先生",
         "MessageKR": "살려줘요",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "救救我",
+        "MessageEN": "Save me."
     },
     {
         "MessageId": 200620412,
@@ -267,7 +267,7 @@
         "ImagePath": "",
         "MessageJP": "おねがい！！！",
         "MessageKR": "선생님 제발!!!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師，拜託你了！！！",
+        "MessageEN": "Please, Sensei!!"
     }
 ]

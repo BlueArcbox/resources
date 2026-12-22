@@ -3,8 +3,8 @@
         "CharacterId": 10151,
         "MessageJP": "アンナ",
         "MessageKR": "안나",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "杏奈",
+        "MessageEN": "Anna"
     },
     {
         "MessageId": 101500160,
@@ -27,8 +27,8 @@
         "ImagePath": "",
         "MessageJP": "こんにちは、仁木アンナです",
         "MessageKR": "안녕하세요 선생님, 니키 안나입니다.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師，你好，我是仁木杏奈",
+        "MessageEN": "Hello Sensei, this is Niki Anna."
     },
     {
         "MessageId": 101510170,
@@ -39,8 +39,8 @@
         "ImagePath": "",
         "MessageJP": "先生は今、お一人ですか？",
         "MessageKR": "혹시 지금 핸드폰 혼자 보고 있으신가요?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "請問你現在是一個人在看手機嗎？",
+        "MessageEN": "Are you alone right now? Is anyone looking over your shoulder?"
     },
     {
         "MessageId": 101510180,
@@ -51,8 +51,8 @@
         "ImagePath": "",
         "MessageJP": "こんにちは！うん、一人だよ",
         "MessageKR": "안녕 안나! 혼자서 보는 중이야.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "嗨，杏奈！我是一個人在看哦",
+        "MessageEN": "Hi, Anna! It's just me right now."
     },
     {
         "MessageId": 101510190,
@@ -63,8 +63,8 @@
         "ImagePath": "",
         "MessageJP": "では、そのまま一人で読み続けていてください",
         "MessageKR": "그러면, 계속 혼자서 봐주세요. 다른 게 아니라",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "那麼請繼續一個人看下去",
+        "MessageEN": "Then please keep it that way."
     },
     {
         "MessageId": 101510191,
@@ -75,8 +75,8 @@
         "ImagePath": "",
         "MessageJP": "実は、とんでもない大発明をしてしまいまして……",
         "MessageKR": "엄청난 대발명을 해버렸어요…….",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "其實我做出了一項不得了的大發明……",
+        "MessageEN": "Because I've invented something undeniably incredible."
     },
     {
         "MessageId": 101510192,
@@ -87,8 +87,8 @@
         "ImagePath": "",
         "MessageJP": "ピアレビューをお願いしてもいいですか？",
         "MessageKR": "괜찮으시다면, 피어리뷰 부탁드려도 될까요?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "方便的話，可以請你幫忙同儕審查嗎？",
+        "MessageEN": "I was hoping to ask you for a peer review."
     },
     {
         "MessageId": 101510200,
@@ -99,8 +99,8 @@
         "ImagePath": "",
         "MessageJP": "役に立てることがあるなら、もちろん！",
         "MessageKR": "도움이 될지는 모르겠지만, 물론이지!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "不知道能不能幫上忙，不過當然沒問題！",
+        "MessageEN": "I don't know what I could do, but of course!"
     },
     {
         "MessageId": 101510210,
@@ -111,8 +111,8 @@
         "ImagePath": "",
         "MessageJP": "助かります！では183号で",
         "MessageKR": "감사합니다! 183호에서 뵐게요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "謝謝！那麼183號見",
+        "MessageEN": "Thank you! I'll see you at 183 then."
     },
     {
         "MessageId": 101510211,
@@ -123,8 +123,8 @@
         "ImagePath": "",
         "MessageJP": "絶対に！他言無用、ですよ！",
         "MessageKR": "절대로! 아무에게도 말하시면 안 돼요!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "絕對！不可以告訴任何人！",
+        "MessageEN": "And! Do not! Ever! Tell anyone! About this!"
     },
     {
         "MessageId": 101500227,
@@ -135,8 +135,8 @@
         "ImagePath": "",
         "MessageJP": "アンナの絆イベントへ",
         "MessageKR": "안나의 인연스토리로",
-        "MessageTW": "前往的羈絆劇情",
-        "MessageEN": "Go to 's Bond Story"
+        "MessageTW": "前往杏奈的羈絆劇情",
+        "MessageEN": "Go to Anna's Bond Story"
     },
     {
         "MessageId": 101510220,
@@ -147,8 +147,8 @@
         "ImagePath": "",
         "MessageJP": "先生……",
         "MessageKR": "선생님…….",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師……",
+        "MessageEN": "Sensei..."
     },
     {
         "MessageId": 101510230,
@@ -159,8 +159,8 @@
         "ImagePath": "",
         "MessageJP": "少しは落ち着いた？",
         "MessageKR": "괜찮아? 좀 진정했어!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "你還好嗎？稍微冷靜一點了嗎？",
+        "MessageEN": "Are you okay? Have you calmed down a bit?"
     },
     {
         "MessageId": 101510240,
@@ -171,8 +171,8 @@
         "ImagePath": "",
         "MessageJP": "ええ……ありがとうございます",
         "MessageKR": "네에…… 감사합니다.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "嗯……謝謝你",
+        "MessageEN": "Yes... Thank you."
     },
     {
         "MessageId": 101510241,
@@ -183,8 +183,8 @@
         "ImagePath": "",
         "MessageJP": "閉所恐怖症ではないんですが",
         "MessageKR": "폐소공포증이 있는 건 아닌데,",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "雖然我沒有幽閉恐懼症",
+        "MessageEN": "It's not like I have claustrophobia..."
     },
     {
         "MessageId": 101510242,
@@ -195,8 +195,8 @@
         "ImagePath": "",
         "MessageJP": "先生に会えなくなると思うと、怖かったです……",
         "MessageKR": "선생님을 못 뵙게 되는 건 무서웠어요…….",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "但想到再也見不到老師就覺得很害怕……",
+        "MessageEN": "But I thought I wouldn't be able to see you, and I got scared..."
     },
     {
         "MessageId": 101510250,
@@ -207,8 +207,8 @@
         "ImagePath": "",
         "MessageJP": "でも大発明だったね！",
         "MessageKR": "그래도 대발명을 했잖니!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "不過你完成了一項大發明啊！",
+        "MessageEN": "Your invention was great!"
     },
     {
         "MessageId": 101510260,
@@ -219,8 +219,8 @@
         "ImagePath": "",
         "MessageJP": "いえ、実はテストを続けていたら……",
         "MessageKR": "그게, 테스트를 더 해봤는데요,",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "其實，我後來又做了一些測試",
+        "MessageEN": "Actually, I did a few more tests..."
     },
     {
         "MessageId": 101510261,
@@ -229,10 +229,10 @@
         "NextId": 101510262,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageJP": "とけはしないんですが、湿度が低いと壊れてしまうことが分かりました",
+        "MessageJP": "解けはしないんですが、湿度が低いと壊れてしまうことが分かりました",
         "MessageKR": "녹지는 않는데, 습도가 낮으면 승화해서 부서졌어요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "它是不會融化，但濕度一低就會昇華碎掉",
+        "MessageEN": "It doesn't melt, but it sublimates and shatters in a low-moisture environment."
     },
     {
         "MessageId": 101510262,
@@ -243,8 +243,8 @@
         "ImagePath": "",
         "MessageJP": "なので、病棟の増築には使えません……",
         "MessageKR": "그래서, 병원 건설에 도움은 주지 못하게 되었어요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "所以沒辦法用來蓋醫院了",
+        "MessageEN": "So it might not hit the mark for hospital construction."
     },
     {
         "MessageId": 101510270,
@@ -255,8 +255,8 @@
         "ImagePath": "",
         "MessageJP": "残念ですが、別のものを考えようかと",
         "MessageKR": "아쉽지만 다른 발명을 생각해 보려고요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "雖然很可惜，但我想試著構思別的發明",
+        "MessageEN": "A shame, but inventing is about moving the wheel forward!"
     },
     {
         "MessageId": 101510280,
@@ -267,8 +267,8 @@
         "ImagePath": "",
         "MessageJP": "元気出して！私も手伝うから！",
         "MessageKR": "기운 내자! 선생님이 도와줄게!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "打起精神！老師會幫你的！",
+        "MessageEN": "Keep your chin up! I'll do whatever I can to help!"
     },
     {
         "MessageId": 101510280,
@@ -279,8 +279,8 @@
         "ImagePath": "",
         "MessageJP": "諦めずに人助けをしようとして偉いね！",
         "MessageKR": "포기하지 않고 남을 도우려는 거, 멋있어!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "不放棄幫助別人，這樣的你很棒！",
+        "MessageEN": "I admire the way you never give up on helping anyone."
     },
     {
         "MessageId": 101510290,
@@ -291,8 +291,8 @@
         "ImagePath": "",
         "MessageJP": "ありがとうございます、先生！",
         "MessageKR": "네! 고마워요, 선생님!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "嗯！謝謝你，老師！",
+        "MessageEN": "Thank you, Sensei!"
     },
     {
         "MessageId": 101510291,
@@ -303,8 +303,8 @@
         "ImagePath": "",
         "MessageJP": "仮設建築物を作る分には問題ないので",
         "MessageKR": "이걸로 임시 가건물 같은 건 만들 수 있을 테니까,",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "畢竟這個應該還能用來蓋臨時建築",
+        "MessageEN": "We can use it to make temporary shelters,"
     },
     {
         "MessageId": 101510292,
@@ -315,8 +315,8 @@
         "ImagePath": "",
         "MessageJP": "アンナクリートもどこかで役に立てると思います",
         "MessageKR": "이 발명도, 어떤 식이건 세상에 도움이 될 거예요!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "這項發明一定能以某種方式幫上大家的！",
+        "MessageEN": "so this invention will help the world, one way or another!"
     },
     {
         "MessageId": 101510300,
@@ -327,7 +327,7 @@
         "ImagePath": "",
         "MessageJP": "えへへ！",
         "MessageKR": "헤헤!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "耶嘿嘿！",
+        "MessageEN": "Teehee"
     }
 ]

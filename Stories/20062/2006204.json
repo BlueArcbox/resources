@@ -3,8 +3,8 @@
         "CharacterId": 20062,
         "MessageJP": "エリナ",
         "MessageKR": "에리나",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "惠理奈",
+        "MessageEN": "Erina"
     },
     {
         "MessageId": 200610420,
@@ -27,8 +27,8 @@
         "ImagePath": "",
         "MessageJP": "先生～、ちょっと聞きたいことがあるんですけどぉ～",
         "MessageKR": "선생님\\~ 뭐 묻고 싶은 게 있는데요오\\~",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師～我有件事想問你～",
+        "MessageEN": "Senseiii! I wanna ask you something!"
     },
     {
         "MessageId": 200620430,
@@ -39,8 +39,8 @@
         "ImagePath": "",
         "MessageJP": "あ、これはなんて言うんだっけ",
         "MessageKR": "아, 그거 뭐라고 하더라",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "啊，那個叫什麼來著",
+        "MessageEN": "Um, what do you call that again"
     },
     {
         "MessageId": 200620431,
@@ -51,8 +51,8 @@
         "ImagePath": "",
         "MessageJP": "親しみや感謝を込めて何かをあげること……",
         "MessageKR": "친근함이나 감사를 담아 남에게 선사로 주는 물품……?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "帶著親近或感謝之意送給別人的東西……？",
+        "MessageEN": "Something you give someone as a gesture of affection?"
     },
     {
         "MessageId": 200620440,
@@ -63,8 +63,8 @@
         "ImagePath": "",
         "MessageJP": "贈り物？",
         "MessageKR": "선물?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "禮物？",
+        "MessageEN": "You mean a present?"
     },
     {
         "MessageId": 200620450,
@@ -75,8 +75,8 @@
         "ImagePath": "",
         "MessageJP": "あ、そうです！なんか単語が難しくて",
         "MessageKR": "아 맞아요! 은근히 단어가 어렵다니깐.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "啊對！那個詞意外地難想起來耶",
+        "MessageEN": "Yes! Words can be hard sometimes."
     },
     {
         "MessageId": 200620451,
@@ -87,8 +87,8 @@
         "ImagePath": "",
         "MessageJP": "それで、先生欲しいものとかありますか？",
         "MessageKR": "아무튼, 선생님 받고 싶은 선물 있어요?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "總之，老師有想收到什麼禮物嗎？",
+        "MessageEN": "Anyways, is there a present you'd like, Sensei?"
     },
     {
         "MessageId": 200620460,
@@ -99,8 +99,8 @@
         "ImagePath": "",
         "MessageJP": "どうして急に？",
         "MessageKR": "갑자기?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "怎麼這麼突然？",
+        "MessageEN": "Out of the blue?"
     },
     {
         "MessageId": 200620470,
@@ -111,8 +111,8 @@
         "ImagePath": "",
         "MessageJP": "いやなんというか、ふと何かあげたくなったんです",
         "MessageKR": "갑자기는 아니고! 뭔가 드리고 싶다고 생각하긴 했거든요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "也不算突然啦！我之前就想送你什麼東西了",
+        "MessageEN": "It's not out of the blue! I've been thinking about wanting to give you something."
     },
     {
         "MessageId": 200620471,
@@ -123,8 +123,8 @@
         "ImagePath": "",
         "MessageJP": "でも何をあげたらいいのか分からなくて……",
         "MessageKR": "근데 뭘 드려야 할지 몰라서",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "但我不知道該送什麼",
+        "MessageEN": "But I wasn't sure what I should give you."
     },
     {
         "MessageId": 200620480,
@@ -135,8 +135,8 @@
         "ImagePath": "",
         "MessageJP": "うーん",
         "MessageKR": "음",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "唔嗯",
+        "MessageEN": "um"
     },
     {
         "MessageId": 200620490,
@@ -147,8 +147,8 @@
         "ImagePath": "",
         "MessageJP": "そうだ！アレを作ろう！",
         "MessageKR": "아! 그거 만들면 되겠다!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "啊！做那個就好了！",
+        "MessageEN": "Ah! I should make that!"
     },
     {
         "MessageId": 200620491,
@@ -159,8 +159,8 @@
         "ImagePath": "",
         "MessageJP": "よ～し！じゃあ今から作ってみます！溶鉱炉つけなきゃ",
         "MessageKR": "좋아! 지금 바로 만들어볼게요! 용광로 불 켜야지!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "好！我現在就來做！得把熔爐點起來！",
+        "MessageEN": "Okay! I'll try making it right now! Let me go light up the blast furnace!"
     },
     {
         "MessageId": 200620500,
@@ -171,8 +171,8 @@
         "ImagePath": "",
         "MessageJP": "溶鉱炉！？",
         "MessageKR": "용광로?!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "熔爐！？",
+        "MessageEN": "Blast furnace?!"
     },
     {
         "MessageId": 200610507,
@@ -183,7 +183,7 @@
         "ImagePath": "",
         "MessageJP": "エリナの絆イベントへ",
         "MessageKR": "에리나의 인연스토리로",
-        "MessageTW": "前往的羈絆劇情",
-        "MessageEN": "Go to 's Bond Story"
+        "MessageTW": "前往惠理奈的羈絆劇情",
+        "MessageEN": "Go to Erina's Bond Story"
     }
 ]

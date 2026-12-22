@@ -3,8 +3,8 @@
         "CharacterId": 20062,
         "MessageJP": "エリナ",
         "MessageKR": "에리나",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "惠理奈",
+        "MessageEN": "Erina"
     },
     {
         "MessageId": 200610160,
@@ -27,8 +27,8 @@
         "ImagePath": "",
         "MessageJP": "勉強の最大の欠点",
         "MessageKR": "공부의 최대 단점.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "讀書最大的缺點",
+        "MessageEN": "The biggest downside of studying..."
     },
     {
         "MessageId": 200620170,
@@ -39,8 +39,8 @@
         "ImagePath": "",
         "MessageJP": "それは……終わりがないことです",
         "MessageKR": "바로…… 끝이 없다는 것…….",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "就是……永遠沒有盡頭……",
+        "MessageEN": "there's...just...no end to it..."
     },
     {
         "MessageId": 200620180,
@@ -51,8 +51,8 @@
         "ImagePath": "",
         "MessageJP": "欠点かどうかはともかく、たしかにね",
         "MessageKR": "단점인지는 모르겠지만, 이해는 되네!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "雖然不知道算不算缺點，但我懂！",
+        "MessageEN": "I understand, but is that really a downside?"
     },
     {
         "MessageId": 200620190,
@@ -63,8 +63,8 @@
         "ImagePath": "",
         "MessageJP": "勉強やだ！本もやだ！",
         "MessageKR": "공부 싫어! 책도 싫어!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "討厭讀書！也討厭書！",
+        "MessageEN": "I hate studying! And books! I hate it all!"
     },
     {
         "MessageId": 200620191,
@@ -75,8 +75,8 @@
         "ImagePath": "",
         "MessageJP": "勉強しないで知識だけ吸収したい～！",
         "MessageKR": "공부 안 하고 지식만 얻을 수 있음 진짜 좋을 텐데!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "如果不用讀書就能獲得知識，那該有多好！",
+        "MessageEN": "I wish I could just inject the knowledge into my brain without studying!"
     },
     {
         "MessageId": 200620192,
@@ -87,8 +87,8 @@
         "ImagePath": "",
         "MessageJP": "先生もそう思いません？",
         "MessageKR": "그쵸! 선생님!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "對吧！老師！",
+        "MessageEN": "Don't you agree, Sensei?!"
     },
     {
         "MessageId": 200620200,
@@ -99,8 +99,8 @@
         "ImagePath": "",
         "MessageJP": "先生として黙秘権を行使します",
         "MessageKR": "선생님으로서 묵비권을 행사합니다.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "身為老師，我要行使緘默權",
+        "MessageEN": "I exercise my right to remain silent."
     },
     {
         "MessageId": 200620210,
@@ -111,8 +111,8 @@
         "ImagePath": "",
         "MessageJP": "ブー！ブー！",
         "MessageKR": "우-! 우-!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "噓～！噓～！",
+        "MessageEN": "Boo! Boo!"
     },
     {
         "MessageId": 200620211,
@@ -123,8 +123,8 @@
         "ImagePath": "",
         "MessageJP": "先生は生徒の肩を持つべきだー！",
         "MessageKR": "학생의 편을 들어달라!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "請站在學生這邊！",
+        "MessageEN": "You should stand with your students!"
     },
     {
         "MessageId": 200620220,
@@ -135,8 +135,8 @@
         "ImagePath": "",
         "MessageJP": "最近、相手を説得するには知識も必要なのかもと思って……",
         "MessageKR": "요새, 지식이 부족하면 설득력이 떨어지는 걸 느꼈거든요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "最近我發現，知識不足的話，說服力就會降低",
+        "MessageEN": "Lately, I've been thinking that sounding uneducated makes you less persuasive."
     },
     {
         "MessageId": 200620221,
@@ -147,8 +147,8 @@
         "ImagePath": "",
         "MessageJP": "勉強してたんですけど、集中できなかったので連絡しちゃいました、えへっ！",
         "MessageKR": "그래서 공부하다가 집중이 잘 안돼서 연락해봤어요, 에헷!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "所以讀書讀到一半不太能專心，就聯絡老師了，耶嘿嘿！",
+        "MessageEN": "So I was like, I'm gonna study! But I couldn't focus, so now I'm talking to you!"
     },
     {
         "MessageId": 200620222,
@@ -159,8 +159,8 @@
         "ImagePath": "",
         "MessageJP": "というわけで、勉強にもどりま～す",
         "MessageKR": "그럼 다시 공부하러-",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "那我回去繼續讀書囉～",
+        "MessageEN": "That said, I'm off to study a"
     },
     {
         "MessageId": 200610237,
@@ -171,8 +171,8 @@
         "ImagePath": "",
         "MessageJP": "エリナの絆イベントへ",
         "MessageKR": "에리나의 인연스토리로",
-        "MessageTW": "前往的羈絆劇情",
-        "MessageEN": "Go to 's Bond Story"
+        "MessageTW": "前往惠理奈的羈絆劇情",
+        "MessageEN": "Go to Erina's Bond Story"
     },
     {
         "MessageId": 200620230,
@@ -183,8 +183,8 @@
         "ImagePath": "",
         "MessageJP": "先生、あれから大丈夫でしたか？",
         "MessageKR": "선생님 괜찮으세요?!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "老師，你還好嗎！？",
+        "MessageEN": "Sensei, are you okay?!"
     },
     {
         "MessageId": 200620231,
@@ -195,8 +195,8 @@
         "ImagePath": "",
         "MessageJP": "怪我はないんですよね？うまく立てないように見えたんですけど……",
         "MessageKR": "다리 다치신 건 아니죠? 제대로 일어나지 못하셨는데…….",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "你的腿沒有受傷吧？剛才都沒辦法好好站起來……",
+        "MessageEN": "Are your legs okay? You couldn't even get up properly..."
     },
     {
         "MessageId": 200620240,
@@ -207,8 +207,8 @@
         "ImagePath": "",
         "MessageJP": "生きてるから万事おっけー！",
         "MessageKR": "괜찮아 살아있으면 오케이!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "沒事，活著就沒問題！",
+        "MessageEN": "As long as I'm alive, that's all that matters!"
     },
     {
         "MessageId": 200620250,
@@ -219,8 +219,8 @@
         "ImagePath": "",
         "MessageJP": "やっぱり一度手を付けた勉強は最後までやりきらないといけませんね",
         "MessageKR": "역시 한번 시작한 공부는 끝까지 해야 했어요!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "開始學的東西果然還是該學到底！",
+        "MessageEN": "I knew it! Once I start studying something, I have to see it through to the end!"
     },
     {
         "MessageId": 200620251,
@@ -231,8 +231,8 @@
         "ImagePath": "",
         "MessageJP": "危うく永遠に一つの体で生きていくところでした",
         "MessageKR": "영영 한 몸으로 살아갈 뻔했네요.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我們差點就要永遠共用一個身體了",
+        "MessageEN": "We almost ended up living as one body forever."
     },
     {
         "MessageId": 200620260,
@@ -243,8 +243,8 @@
         "ImagePath": "",
         "MessageJP": "これも挑戦のうちだよ！心配しないで！",
         "MessageKR": "시행착오라고 치자! 걱정 말라구!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "就當作是從錯誤中學習吧！別擔心！",
+        "MessageEN": "Invention is trial and error! It's okay!"
     },
     {
         "MessageId": 200620270,
@@ -255,7 +255,7 @@
         "ImagePath": "",
         "MessageJP": "ありがとうございます……",
         "MessageKR": "감사합니다아…….",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "謝謝你……",
+        "MessageEN": "Thank you..."
     }
 ]

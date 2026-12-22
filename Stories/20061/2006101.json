@@ -3,8 +3,8 @@
         "CharacterId": 20061,
         "MessageJP": "カスミ（水着）",
         "MessageKR": "카스미(수영복)",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "佳澄（泳裝）",
+        "MessageEN": "Kasumi (Swimsuit)"
     },
     {
         "MessageId": 200600010,
@@ -27,8 +27,8 @@
         "ImagePath": "",
         "MessageJP": "んむ！！",
         "MessageKR": "음\\~",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "嗯～",
+        "MessageEN": "Hm..."
     },
     {
         "MessageId": 200610020,
@@ -39,8 +39,8 @@
         "ImagePath": "",
         "MessageJP": "んむむっ！！！",
         "MessageKR": "으으음\\~\\~\\~",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "嗯嗯～～～",
+        "MessageEN": "Hmm..."
     },
     {
         "MessageId": 200610021,
@@ -51,8 +51,8 @@
         "ImagePath": "",
         "MessageJP": "むむむむむ～っ！！！！",
         "MessageKR": "으으으으으음!!!!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "嗯嗯嗯嗯嗯！！！！",
+        "MessageEN": "Hmmmmmm!!!"
     },
     {
         "MessageId": 200610030,
@@ -63,8 +63,8 @@
         "ImagePath": "",
         "MessageJP": "見たことあるパターンだ……",
         "MessageKR": "봤던 패턴이다…….",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "這個套路我看過……",
+        "MessageEN": "I've seen this play before..."
     },
     {
         "MessageId": 200610030,
@@ -75,8 +75,8 @@
         "ImagePath": "",
         "MessageJP": "何かお困り？",
         "MessageKR": "뭐 도와줄까?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "要我幫忙嗎？",
+        "MessageEN": "What do you need?"
     },
     {
         "MessageId": 200610040,
@@ -87,8 +87,8 @@
         "ImagePath": "",
         "MessageJP": "さすがは先生",
         "MessageKR": "역시 선생님!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "不愧是老師！",
+        "MessageEN": "I knew I could count on you, Sensei!"
     },
     {
         "MessageId": 200610041,
@@ -99,8 +99,8 @@
         "ImagePath": "",
         "MessageJP": "察しが良くて助かる！",
         "MessageKR": "말하지 않아도 알아준다니까!",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "不用說就能明白，真是幫大忙了！",
+        "MessageEN": "I knew I didn't have to spell it out for you!"
     },
     {
         "MessageId": 200610050,
@@ -111,8 +111,8 @@
         "ImagePath": "",
         "MessageJP": "そうだな――まずは",
         "MessageKR": "일단은…….",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "首先嘛……",
+        "MessageEN": "For starters..."
     },
     {
         "MessageId": 200610051,
@@ -123,8 +123,8 @@
         "ImagePath": "",
         "MessageJP": "会って話すとしようか？",
         "MessageKR": "만나서 이야기할까?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "要不要見面再談？",
+        "MessageEN": "Let's meet up and talk, yeah?"
     },
     {
         "MessageId": 200600067,
@@ -135,8 +135,8 @@
         "ImagePath": "",
         "MessageJP": "カスミ（水着）の絆イベントへ",
         "MessageKR": "카스미(수영복)의 인연스토리로",
-        "MessageTW": "前往的羈絆劇情",
-        "MessageEN": "Go to 's Bond Story"
+        "MessageTW": "前往佳澄（泳裝）的羈絆劇情",
+        "MessageEN": "Go to Kasumi (Swimsuit)'s Bond Story"
     },
     {
         "MessageId": 200610060,
@@ -147,8 +147,8 @@
         "ImagePath": "",
         "MessageJP": "おかげで買い物がはかどった",
         "MessageKR": "오늘은 덕분에 살았네\\~",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "今天多虧你幫忙，真是救了我～",
+        "MessageEN": "I owe you one today..."
     },
     {
         "MessageId": 200610070,
@@ -159,8 +159,8 @@
         "ImagePath": "",
         "MessageJP": "感謝する",
         "MessageKR": "고마웠어\\~",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "謝啦～",
+        "MessageEN": "Thank you!"
     },
     {
         "MessageId": 200610080,
@@ -171,8 +171,8 @@
         "ImagePath": "",
         "MessageJP": "たい焼きと一緒に封筒が入ってたよ",
         "MessageKR": "붕어빵에 봉투가 끼워져 있는데.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "鯛魚燒裡夾著一個信封耶。",
+        "MessageEN": "There was an envelope with the taiyaki."
     },
     {
         "MessageId": 200610080,
@@ -183,8 +183,8 @@
         "ImagePath": "",
         "MessageJP": "これはカスミの？",
         "MessageKR": "잘못 섞여온 거 같아.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "好像是不小心混進來的。",
+        "MessageEN": "I think it got mixed in."
     },
     {
         "MessageId": 200610090,
@@ -195,8 +195,8 @@
         "ImagePath": "",
         "MessageJP": "ああ",
         "MessageKR": "아.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "啊。",
+        "MessageEN": "Ah."
     },
     {
         "MessageId": 200610091,
@@ -207,8 +207,8 @@
         "ImagePath": "",
         "MessageJP": "それはちょっとした手間賃さ",
         "MessageKR": "그건 거마비야.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "那是給你的跑腿費。",
+        "MessageEN": "That's for travel expenses."
     },
     {
         "MessageId": 200610092,
@@ -219,8 +219,8 @@
         "ImagePath": "",
         "MessageJP": "とっておくといい",
         "MessageKR": "챙겨둬.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "你就收下吧。",
+        "MessageEN": "Keep it."
     },
     {
         "MessageId": 200610100,
@@ -231,8 +231,8 @@
         "ImagePath": "",
         "MessageJP": "返しに行くよ",
         "MessageKR": "지금 어디야?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "你現在在哪裡？",
+        "MessageEN": "Where are you right now?"
     },
     {
         "MessageId": 200610100,
@@ -243,8 +243,8 @@
         "ImagePath": "",
         "MessageJP": "今どこ？",
         "MessageKR": "만나서 돌려줄게.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我見面後還給你。",
+        "MessageEN": "I'll come bring it back to you."
     },
     {
         "MessageId": 200610110,
@@ -255,8 +255,8 @@
         "ImagePath": "",
         "MessageJP": "遠慮は無用だ",
         "MessageKR": "거참, 사양 안 해도 된다니까.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "真是的，都說不用客氣了。",
+        "MessageEN": "Stop being so serious!"
     },
     {
         "MessageId": 200610111,
@@ -267,8 +267,8 @@
         "ImagePath": "",
         "MessageJP": "そうせねば気が済まんのだよ",
         "MessageKR": "내가 불편해서 그래.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "不這麼做我會過意不去。",
+        "MessageEN": "Stop! You're making me uncomfortable!"
     },
     {
         "MessageId": 200610120,
@@ -279,8 +279,8 @@
         "ImagePath": "",
         "MessageJP": "カスミ？",
         "MessageKR": "카스미.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "佳澄。",
+        "MessageEN": "Kasumi."
     },
     {
         "MessageId": 200610130,
@@ -291,8 +291,8 @@
         "ImagePath": "",
         "MessageJP": "はぁ……",
         "MessageKR": "알겠어.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "知道了。",
+        "MessageEN": "Fine."
     },
     {
         "MessageId": 200610131,
@@ -303,8 +303,8 @@
         "ImagePath": "",
         "MessageJP": "分かった",
         "MessageKR": "알겠습니다, 선생님.",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "我知道了，老師。",
+        "MessageEN": "Fine, Sensei."
     },
     {
         "MessageId": 200610140,
@@ -315,7 +315,7 @@
         "ImagePath": "",
         "MessageJP": "分かったとも",
         "MessageKR": "됐지?",
-        "MessageTW": "",
-        "MessageEN": ""
+        "MessageTW": "這樣可以了吧？",
+        "MessageEN": "We good now?"
     }
 ]
