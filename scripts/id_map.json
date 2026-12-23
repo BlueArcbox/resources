@@ -2357,6 +2357,19 @@
             false
         ]
     },
+    "10156": {
+        "kivo_id": 653,
+        "avatar": "https://static.kivo.wiki/images/students/肥田 /original/ikumi.jpg",
+        "momotalk": "",
+        "name_en": "Ikumi",
+        "name_jp": "イクミ",
+        "name_zh": "育美",
+        "nicknames": [],
+        "sticker_download_flag": [
+            true,
+            false
+        ]
+    },
     "13000": {
         "kivo_id": 24,
         "gamekee_id": 66752,
@@ -3863,6 +3876,19 @@
         "name_en": "Urara",
         "name_jp": "ウララ",
         "name_zh": "丽",
+        "nicknames": [],
+        "sticker_download_flag": [
+            true,
+            false
+        ]
+    },
+    "20065": {
+        "kivo_id": 654,
+        "avatar": "https://static.kivo.wiki/images/students/真壁 麻美/original/59573f2888d3826dee1c48fdcc9d299f.png",
+        "momotalk": "",
+        "name_en": "Mami",
+        "name_jp": "マミ",
+        "name_zh": "真美",
         "nicknames": [],
         "sticker_download_flag": [
             true,

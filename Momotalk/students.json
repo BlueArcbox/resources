@@ -11772,5 +11772,57 @@
             "ItemId": 26004,
             "ItemType": "マジカル"
         }
+    },
+    {
+        "Id": 10156,
+        "Avatar": [
+            "/api/Avatars/Kivo/Released/10156.webp"
+        ],
+        "Name": {
+            "jp": "イクミ",
+            "kr": "이쿠미",
+            "zh": "育美"
+        },
+        "Bio": {
+            "jp": "園芸部への入部・相談はいつでも大歓迎です！",
+            "kr": "원예부원 상시 모집 / 상담 받고 있습니다!",
+            "zh": ""
+        },
+        "Nickname": [
+            "Ikumi"
+        ],
+        "Birthday": "5/4",
+        "Age": "17歳",
+        "School": "Trinity",
+        "Club": "GardeningClub",
+        "Star": 3,
+        "Released": true,
+        "Related": null
+    },
+    {
+        "Id": 20065,
+        "Avatar": [
+            "/api/Avatars/Kivo/Released/20065.webp"
+        ],
+        "Name": {
+            "jp": "マミ",
+            "kr": "마미",
+            "zh": "真美"
+        },
+        "Bio": {
+            "jp": "用件だけどぞ",
+            "kr": "용건만 간단히",
+            "zh": ""
+        },
+        "Nickname": [
+            "Mami"
+        ],
+        "Birthday": "10/28",
+        "Age": "16歳",
+        "School": "Trinity",
+        "Club": "GardeningClub",
+        "Star": 3,
+        "Released": true,
+        "Related": null
     }
 ]

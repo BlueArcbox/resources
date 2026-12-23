@@ -1,0 +1,117 @@
+[
+    {
+        "CharacterId": 10156,
+        "MessageJP": "イクミ",
+        "MessageKR": "이쿠미",
+        "MessageTW": "",
+        "MessageEN": ""
+    },
+    {
+        "MessageId": 101550270,
+        "Flag": 2,
+        "Type": 4,
+        "NextId": 101560270,
+        "MessageType": "Text",
+        "ImagePath": "",
+        "MessageJP": "既読",
+        "MessageKR": "읽혔습니다",
+        "MessageTW": "已讀",
+        "MessageEN": "Message read"
+    },
+    {
+        "MessageId": 101560270,
+        "Flag": 2,
+        "Type": 0,
+        "NextId": 101560280,
+        "MessageType": "Text",
+        "ImagePath": "",
+        "MessageJP": "先生！",
+        "MessageKR": "선생님!",
+        "MessageTW": "",
+        "MessageEN": ""
+    },
+    {
+        "MessageId": 101560280,
+        "Flag": 1,
+        "Type": 0,
+        "NextId": 101560281,
+        "MessageType": "Text",
+        "ImagePath": "",
+        "MessageJP": "予想以上に多くの方が",
+        "MessageKR": "예상보다 더 많은 분이 ",
+        "MessageTW": "",
+        "MessageEN": ""
+    },
+    {
+        "MessageId": 101560281,
+        "Flag": 2,
+        "Type": 0,
+        "NextId": 101560290,
+        "MessageType": "Text",
+        "ImagePath": "",
+        "MessageJP": "相談箱に投稿してくださいました！",
+        "MessageKR": "저희 상담함에 고민을 넣어 주셨어요!",
+        "MessageTW": "",
+        "MessageEN": ""
+    },
+    {
+        "MessageId": 101560290,
+        "Flag": 2,
+        "Type": 3,
+        "NextId": 101560300,
+        "MessageType": "Text",
+        "ImagePath": "",
+        "MessageJP": "おめでとう！",
+        "MessageKR": "잘됐네!",
+        "MessageTW": "",
+        "MessageEN": ""
+    },
+    {
+        "MessageId": 101560300,
+        "Flag": 2,
+        "Type": 0,
+        "NextId": 101560310,
+        "MessageType": "Text",
+        "ImagePath": "",
+        "MessageJP": "園芸に関心のある方がこんなに多いとは……",
+        "MessageKR": "원예에 관심을 가지신 분들이 이렇게 많다니…….",
+        "MessageTW": "",
+        "MessageEN": ""
+    },
+    {
+        "MessageId": 101560310,
+        "Flag": 1,
+        "Type": 0,
+        "NextId": 101560311,
+        "MessageType": "Text",
+        "ImagePath": "",
+        "MessageJP": "本日はトリニティ内を回って",
+        "MessageKR": "해서 오늘은 트리니티를 돌면서",
+        "MessageTW": "",
+        "MessageEN": ""
+    },
+    {
+        "MessageId": 101560311,
+        "Flag": 2,
+        "Type": 0,
+        "NextId": 101550317,
+        "MessageType": "Text",
+        "ImagePath": "",
+        "MessageJP": "投稿してくださった方々にお会いしてみます",
+        "MessageKR": "상담을 신청해 주신 분들을 만나보려 해요",
+        "MessageTW": "",
+        "MessageEN": ""
+    },
+    {
+        "MessageId": 101550317,
+        "Flag": 2,
+        "Type": 2,
+        "NextId": -1,
+        "MessageType": "Text",
+        "ImagePath": "",
+        "MessageJP": "イクミの絆イベントへ",
+        "MessageKR": "이쿠미의 인연스토리로",
+        "MessageTW": "前往的羈絆劇情",
+        "MessageEN": "Go to 's Bond Story"
+    }
+]
